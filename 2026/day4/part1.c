@@ -2,7 +2,7 @@
 #include <stdlib.h>
 #include <string.h>
 
-int solve(char *input, char *prefix);
+char *solve(char *input, char *prefix);
 int check_candidate_squence(char *input, char *squence);
 
 int main(int argc, char *argv[]) {
@@ -19,11 +19,11 @@ int main(int argc, char *argv[]) {
     int len = strlen(line_buffer) - 1;
     if (len == 0)
       continue;
-    line_buffer[len - 1] = 0;
-    printf("Input: '%s' \n", line_buffer);
-    int res = solve(line_buffer, "");
-    printf("\t Sequence size: %d\n", res);
-    total += res;
+    line_buffer[len] = 0;
+    char *res = solve(line_buffer, "");
+    int resl = strlen(res);
+    printf("%s;%s;[%d];\n", line_buffer, res, resl);
+    total += strlen(res);
   }
   printf("Part1: %d\n", total);
 
@@ -49,36 +49,47 @@ const size_t possible_characters_size = 6;
  * Examples:
  * - rbgrgb -> rgb x 2
  * - rg* -> rg x 2 (produces rgrg, which satisfies the condition)
- *
  */
 
-int solve(char *input, char *prefix) {
+char *solve(char *input, char *prefix) {
   const int len = strlen(input);
   const int prefix_length = strlen(prefix);
+  char *rval = 0;
   if (check_candidate_squence(input, prefix) == 1) {
-    return prefix_length;
+    rval = malloc(sizeof(char) * (prefix_length + 1));
+    strcpy(rval, prefix);
+    return rval;
   }
   char *next_prefix = malloc(sizeof(char) * (prefix_length + 2));
   strcpy(next_prefix, prefix);
   char next_char = input[prefix_length];
   if (next_char == '?') {
     int min = 100000;
-    int result = -1;
+    char *min_prefix = malloc(sizeof(char) * prefix_length + 2);
+    char *result = 0;
+    int result_len = 100000;
     for (int i = 0; i < possible_characters_size; i++) {
       next_prefix[prefix_length] = possible_characters[i];
       next_prefix[prefix_length + 1] = '\0';
       result = solve(input, next_prefix);
-      if (result < min)
-        min = result;
+      if (strlen(result) < result_len) {
+        result_len = strlen(result);
+        strcpy(min_prefix, result);
+      }
     }
+    rval = malloc(sizeof(char) * (prefix_length + 2));
+    strcpy(rval, min_prefix);
     free(next_prefix);
-    return min;
+    return rval;
   }
   next_prefix[prefix_length] = next_char;
   next_prefix[prefix_length + 1] = '\0';
-  int result = solve(input, next_prefix);
+  char *result = solve(input, next_prefix);
+  int result_len = strlen(result);
+  rval = malloc(sizeof(char) * (result_len + 1));
+  strcpy(rval, result);
   free(next_prefix);
-  return result;
+  return rval;
 }
 
 int check_candidate_squence(char *input, char *sequence) {
