@@ -1,0 +1,8021 @@
+Input: '???' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '???yv' 
+	 Sequence size: 2
+Input: '??' 
+	 Sequence size: 1
+Input: '?bv??o' 
+	 Sequence size: 5
+Input: '?y?rgr' 
+	 Sequence size: 5
+Input: '?o?' 
+	 Sequence size: 1
+Input: 'bvo?' 
+	 Sequence size: 3
+Input: '?o?' 
+	 Sequence size: 1
+Input: '?y?' 
+	 Sequence size: 1
+Input: '??y?' 
+	 Sequence size: 1
+Input: 'gvv??o' 
+	 Sequence size: 6
+Input: '?o?' 
+	 Sequence size: 1
+Input: 'v???' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '???g?rv' 
+	 Sequence size: 4
+Input: '??b?' 
+	 Sequence size: 1
+Input: 'r???' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'b??' 
+	 Sequence size: 1
+Input: 'r?v??' 
+	 Sequence size: 3
+Input: 'r??' 
+	 Sequence size: 1
+Input: '????g' 
+	 Sequence size: 1
+Input: 'o?' 
+	 Sequence size: 1
+Input: '?r?' 
+	 Sequence size: 1
+Input: '??r?g' 
+	 Sequence size: 3
+Input: '????' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'rvyovrr' 
+	 Sequence size: 6
+Input: '??' 
+	 Sequence size: 1
+Input: 'yb' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: 'v?' 
+	 Sequence size: 1
+Input: 'br?rvg?' 
+	 Sequence size: 6
+Input: '?????v' 
+	 Sequence size: 1
+Input: 'y?o' 
+	 Sequence size: 3
+Input: 'b?' 
+	 Sequence size: 1
+Input: '???g??' 
+	 Sequence size: 1
+Input: '???o???' 
+	 Sequence size: 1
+Input: '?b?g?' 
+	 Sequence size: 3
+Input: 'og???r?' 
+	 Sequence size: 3
+Input: '?rv?' 
+	 Sequence size: 2
+Input: '???vv?' 
+	 Sequence size: 1
+Input: '???or' 
+	 Sequence size: 2
+Input: '??????' 
+	 Sequence size: 1
+Input: 'b?o????' 
+	 Sequence size: 3
+Input: '???' 
+	 Sequence size: 1
+Input: '????yo?' 
+	 Sequence size: 2
+Input: 'b?or?' 
+	 Sequence size: 4
+Input: 'g' 
+	 Sequence size: 1
+Input: '?y??' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'oo?' 
+	 Sequence size: 1
+Input: '?????r?' 
+	 Sequence size: 1
+Input: '??r????' 
+	 Sequence size: 1
+Input: 'o' 
+	 Sequence size: 1
+Input: '??vyv' 
+	 Sequence size: 2
+Input: '?v??' 
+	 Sequence size: 1
+Input: '?y' 
+	 Sequence size: 1
+Input: '??r?' 
+	 Sequence size: 1
+Input: 'g' 
+	 Sequence size: 1
+Input: 'b??' 
+	 Sequence size: 1
+Input: 'g' 
+	 Sequence size: 1
+Input: '???by??' 
+	 Sequence size: 2
+Input: '??v?' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: 'gv??ov' 
+	 Sequence size: 6
+Input: '?g???' 
+	 Sequence size: 1
+Input: '?rv' 
+	 Sequence size: 2
+Input: '?rg??vv' 
+	 Sequence size: 6
+Input: '?' 
+	 Sequence size: 1
+Input: '?o' 
+	 Sequence size: 1
+Input: 'v?rry??' 
+	 Sequence size: 5
+Input: '?o' 
+	 Sequence size: 1
+Input: 'vy' 
+	 Sequence size: 2
+Input: 'y' 
+	 Sequence size: 1
+Input: '?o?' 
+	 Sequence size: 1
+Input: 'r' 
+	 Sequence size: 1
+Input: '?y????' 
+	 Sequence size: 1
+Input: '????b' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: 'g??rg' 
+	 Sequence size: 2
+Input: 'v???' 
+	 Sequence size: 1
+Input: '???r' 
+	 Sequence size: 1
+Input: 'g?' 
+	 Sequence size: 1
+Input: '??g' 
+	 Sequence size: 1
+Input: 'r??b???' 
+	 Sequence size: 2
+Input: '????y' 
+	 Sequence size: 1
+Input: '??b????' 
+	 Sequence size: 1
+Input: '???o?g' 
+	 Sequence size: 3
+Input: '?' 
+	 Sequence size: 1
+Input: 'o????b' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: '????r?' 
+	 Sequence size: 1
+Input: '?g?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?o?' 
+	 Sequence size: 1
+Input: 'v' 
+	 Sequence size: 1
+Input: '????yg?' 
+	 Sequence size: 2
+Input: '????' 
+	 Sequence size: 1
+Input: 'y????' 
+	 Sequence size: 1
+Input: 'g' 
+	 Sequence size: 1
+Input: 'r?' 
+	 Sequence size: 1
+Input: '??????' 
+	 Sequence size: 1
+Input: '?g??' 
+	 Sequence size: 1
+Input: 'b??b' 
+	 Sequence size: 1
+Input: 'y' 
+	 Sequence size: 1
+Input: 'ov?????' 
+	 Sequence size: 2
+Input: '??g???' 
+	 Sequence size: 1
+Input: '?g??' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '??b??g' 
+	 Sequence size: 2
+Input: 'y??yo' 
+	 Sequence size: 3
+Input: '?r?b???' 
+	 Sequence size: 3
+Input: '??b?' 
+	 Sequence size: 1
+Input: '??o?' 
+	 Sequence size: 1
+Input: 'og??' 
+	 Sequence size: 2
+Input: '???v' 
+	 Sequence size: 1
+Input: 'gg??b?' 
+	 Sequence size: 5
+Input: 'vrr' 
+	 Sequence size: 3
+Input: '???y' 
+	 Sequence size: 1
+Input: '?r?v??' 
+	 Sequence size: 3
+Input: '?g' 
+	 Sequence size: 1
+Input: '?v??gr?' 
+	 Sequence size: 5
+Input: '?' 
+	 Sequence size: 1
+Input: '?v?' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '??r' 
+	 Sequence size: 1
+Input: '???yg?' 
+	 Sequence size: 2
+Input: 'o' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: 'vy?ggg?' 
+	 Sequence size: 6
+Input: '????' 
+	 Sequence size: 1
+Input: '???b' 
+	 Sequence size: 1
+Input: '??????' 
+	 Sequence size: 1
+Input: 'b' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?v???' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: '?o????' 
+	 Sequence size: 1
+Input: '?gy???' 
+	 Sequence size: 2
+Input: '????' 
+	 Sequence size: 1
+Input: '?b????' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: 'bg' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: '?v' 
+	 Sequence size: 1
+Input: 'v??' 
+	 Sequence size: 1
+Input: '???o' 
+	 Sequence size: 1
+Input: '?b?' 
+	 Sequence size: 1
+Input: 'o?b' 
+	 Sequence size: 3
+Input: '?????' 
+	 Sequence size: 1
+Input: '??g' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'b?oy???' 
+	 Sequence size: 4
+Input: 'yg' 
+	 Sequence size: 2
+Input: '?????bb' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '??o?y' 
+	 Sequence size: 3
+Input: 'o???v??' 
+	 Sequence size: 3
+Input: 'o??' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '??????b' 
+	 Sequence size: 1
+Input: 'vy?????' 
+	 Sequence size: 2
+Input: '??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'b?vo?r?' 
+	 Sequence size: 4
+Input: '??????y' 
+	 Sequence size: 1
+Input: 'r?????v' 
+	 Sequence size: 4
+Input: '?o' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?g' 
+	 Sequence size: 1
+Input: 'v' 
+	 Sequence size: 1
+Input: '?v??' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'vg?y?' 
+	 Sequence size: 4
+Input: 'g???' 
+	 Sequence size: 1
+Input: '?rr' 
+	 Sequence size: 1
+Input: 'y??ry' 
+	 Sequence size: 2
+Input: 'g???' 
+	 Sequence size: 1
+Input: 'g??r?' 
+	 Sequence size: 2
+Input: 'o??' 
+	 Sequence size: 1
+Input: '??ybr?' 
+	 Sequence size: 3
+Input: '???rgb?' 
+	 Sequence size: 3
+Input: 'b?o?g??' 
+	 Sequence size: 3
+Input: 'g?' 
+	 Sequence size: 1
+Input: 'go?y' 
+	 Sequence size: 4
+Input: '??????' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'y??y' 
+	 Sequence size: 1
+Input: 'r?' 
+	 Sequence size: 1
+Input: '?v?????' 
+	 Sequence size: 1
+Input: '???b' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?gb??' 
+	 Sequence size: 2
+Input: 'v??' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '??o??v?' 
+	 Sequence size: 2
+Input: 'y' 
+	 Sequence size: 1
+Input: 'byo?' 
+	 Sequence size: 3
+Input: '?vg?' 
+	 Sequence size: 2
+Input: '?r???g' 
+	 Sequence size: 3
+Input: 'b????v' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'v??' 
+	 Sequence size: 1
+Input: '????r?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '?b???g' 
+	 Sequence size: 3
+Input: 'bvrg?r?' 
+	 Sequence size: 6
+Input: '???b?' 
+	 Sequence size: 1
+Input: 'yy?' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '??g?g?' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '??by???' 
+	 Sequence size: 2
+Input: '?by' 
+	 Sequence size: 2
+Input: '????' 
+	 Sequence size: 1
+Input: 'r' 
+	 Sequence size: 1
+Input: '??v' 
+	 Sequence size: 1
+Input: '?obo??' 
+	 Sequence size: 2
+Input: '?????' 
+	 Sequence size: 1
+Input: '?y?ob??' 
+	 Sequence size: 4
+Input: '?????v' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?o???' 
+	 Sequence size: 1
+Input: '?b' 
+	 Sequence size: 1
+Input: 'yv??o?' 
+	 Sequence size: 5
+Input: '?????g?' 
+	 Sequence size: 1
+Input: 'yr?????' 
+	 Sequence size: 2
+Input: '???' 
+	 Sequence size: 1
+Input: '???????' 
+	 Sequence size: 1
+Input: '??v?' 
+	 Sequence size: 1
+Input: 'y' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'r??' 
+	 Sequence size: 1
+Input: 'v?r' 
+	 Sequence size: 3
+Input: 'o?????' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '??vy??' 
+	 Sequence size: 2
+Input: '?r' 
+	 Sequence size: 1
+Input: '?b???' 
+	 Sequence size: 1
+Input: '?g???' 
+	 Sequence size: 1
+Input: '??o?v??' 
+	 Sequence size: 3
+Input: 'ryo?' 
+	 Sequence size: 3
+Input: '???' 
+	 Sequence size: 1
+Input: '??r' 
+	 Sequence size: 1
+Input: 'y' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: 'v' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: 'v?b?g?' 
+	 Sequence size: 3
+Input: '??' 
+	 Sequence size: 1
+Input: 'v' 
+	 Sequence size: 1
+Input: 'bv???b' 
+	 Sequence size: 3
+Input: '?g?v?' 
+	 Sequence size: 3
+Input: '?b' 
+	 Sequence size: 1
+Input: '?b????v' 
+	 Sequence size: 2
+Input: '?r????g' 
+	 Sequence size: 2
+Input: 'b????' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'g??yy?' 
+	 Sequence size: 5
+Input: 'o?' 
+	 Sequence size: 1
+Input: '?y?v' 
+	 Sequence size: 3
+Input: '?g?????' 
+	 Sequence size: 1
+Input: '?o?vvg?' 
+	 Sequence size: 5
+Input: 'b' 
+	 Sequence size: 1
+Input: '??????y' 
+	 Sequence size: 1
+Input: 'bov???' 
+	 Sequence size: 3
+Input: '????' 
+	 Sequence size: 1
+Input: '??b?o' 
+	 Sequence size: 3
+Input: 'og?????' 
+	 Sequence size: 2
+Input: 'o?r?ygr' 
+	 Sequence size: 7
+Input: '?????b?' 
+	 Sequence size: 1
+Input: '??g?b?' 
+	 Sequence size: 3
+Input: '?or?br' 
+	 Sequence size: 5
+Input: 'y??g?o' 
+	 Sequence size: 4
+Input: 'g?' 
+	 Sequence size: 1
+Input: '??y' 
+	 Sequence size: 1
+Input: 'v??????' 
+	 Sequence size: 1
+Input: 'g?r??v?' 
+	 Sequence size: 4
+Input: '?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '??g?' 
+	 Sequence size: 1
+Input: '??vovo?' 
+	 Sequence size: 2
+Input: 'o???' 
+	 Sequence size: 1
+Input: '?vo??g?' 
+	 Sequence size: 5
+Input: '?o?o??g' 
+	 Sequence size: 2
+Input: '?v?v???' 
+	 Sequence size: 1
+Input: '??g??' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: '???g' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?r?' 
+	 Sequence size: 1
+Input: '?b?' 
+	 Sequence size: 1
+Input: '?vbo' 
+	 Sequence size: 3
+Input: '?????y' 
+	 Sequence size: 1
+Input: '?gv?' 
+	 Sequence size: 2
+Input: 'o?yr?b' 
+	 Sequence size: 4
+Input: '??????' 
+	 Sequence size: 1
+Input: '?o?bo' 
+	 Sequence size: 3
+Input: 'o??v??' 
+	 Sequence size: 2
+Input: 'by??' 
+	 Sequence size: 2
+Input: '??br???' 
+	 Sequence size: 2
+Input: 'o' 
+	 Sequence size: 1
+Input: 'og' 
+	 Sequence size: 2
+Input: '?b??' 
+	 Sequence size: 1
+Input: 'rro???' 
+	 Sequence size: 3
+Input: 'g' 
+	 Sequence size: 1
+Input: 'y?rr' 
+	 Sequence size: 4
+Input: '?b??' 
+	 Sequence size: 1
+Input: '????r' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'rv' 
+	 Sequence size: 2
+Input: 'o' 
+	 Sequence size: 1
+Input: 'y?' 
+	 Sequence size: 1
+Input: 'g???' 
+	 Sequence size: 1
+Input: '???vr' 
+	 Sequence size: 2
+Input: 'o??o??g' 
+	 Sequence size: 4
+Input: '?g??' 
+	 Sequence size: 1
+Input: '?????g?' 
+	 Sequence size: 1
+Input: 'b?vb??' 
+	 Sequence size: 3
+Input: '??gv??' 
+	 Sequence size: 2
+Input: '?g??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'y' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'rb??' 
+	 Sequence size: 2
+Input: '?r???' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'g??boo' 
+	 Sequence size: 6
+Input: 'g??' 
+	 Sequence size: 1
+Input: 'yrggo??' 
+	 Sequence size: 5
+Input: 'b' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'v???' 
+	 Sequence size: 1
+Input: 'vo??y?' 
+	 Sequence size: 5
+Input: '?????r' 
+	 Sequence size: 1
+Input: 'b??' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '???g???' 
+	 Sequence size: 1
+Input: '????g' 
+	 Sequence size: 1
+Input: 'y??' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '??????r' 
+	 Sequence size: 1
+Input: 'g' 
+	 Sequence size: 1
+Input: '???v?' 
+	 Sequence size: 1
+Input: '?r' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'b?' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: 'bb' 
+	 Sequence size: 1
+Input: 'r?ob?r' 
+	 Sequence size: 4
+Input: 'g??' 
+	 Sequence size: 1
+Input: '?v?y' 
+	 Sequence size: 3
+Input: '?' 
+	 Sequence size: 1
+Input: '?v?' 
+	 Sequence size: 1
+Input: 'v??' 
+	 Sequence size: 1
+Input: '??v??y?' 
+	 Sequence size: 2
+Input: '???' 
+	 Sequence size: 1
+Input: 'o??r??' 
+	 Sequence size: 2
+Input: '???' 
+	 Sequence size: 1
+Input: 'y?' 
+	 Sequence size: 1
+Input: '?o' 
+	 Sequence size: 1
+Input: 'gb' 
+	 Sequence size: 2
+Input: '?y??' 
+	 Sequence size: 1
+Input: '?vy?' 
+	 Sequence size: 2
+Input: 'rv' 
+	 Sequence size: 2
+Input: '??b???' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: 'go?oy??' 
+	 Sequence size: 5
+Input: 'r???o?' 
+	 Sequence size: 3
+Input: '??' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '??y??y?' 
+	 Sequence size: 1
+Input: '???o' 
+	 Sequence size: 1
+Input: '?o' 
+	 Sequence size: 1
+Input: 'gvyb?v' 
+	 Sequence size: 4
+Input: 'gv' 
+	 Sequence size: 2
+Input: '?g' 
+	 Sequence size: 1
+Input: 'g???' 
+	 Sequence size: 1
+Input: 'o?b?' 
+	 Sequence size: 3
+Input: 'rr' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?vy???y' 
+	 Sequence size: 2
+Input: 'ov?' 
+	 Sequence size: 2
+Input: '?r??o' 
+	 Sequence size: 2
+Input: '??o?yo' 
+	 Sequence size: 3
+Input: 'r??v' 
+	 Sequence size: 2
+Input: '???y' 
+	 Sequence size: 1
+Input: '?g?' 
+	 Sequence size: 1
+Input: '??ogy?' 
+	 Sequence size: 3
+Input: '?o' 
+	 Sequence size: 1
+Input: '???b?o' 
+	 Sequence size: 3
+Input: '?' 
+	 Sequence size: 1
+Input: '?ov?g' 
+	 Sequence size: 4
+Input: '???v?y?' 
+	 Sequence size: 3
+Input: '????' 
+	 Sequence size: 1
+Input: 'y' 
+	 Sequence size: 1
+Input: '?orbb' 
+	 Sequence size: 4
+Input: '?y?' 
+	 Sequence size: 1
+Input: 'b?' 
+	 Sequence size: 1
+Input: '?gb??' 
+	 Sequence size: 2
+Input: '???' 
+	 Sequence size: 1
+Input: 'y????g?' 
+	 Sequence size: 2
+Input: 'r?r???v' 
+	 Sequence size: 5
+Input: '?' 
+	 Sequence size: 1
+Input: 'b' 
+	 Sequence size: 1
+Input: 'v?g?' 
+	 Sequence size: 3
+Input: '??' 
+	 Sequence size: 1
+Input: '??o?' 
+	 Sequence size: 1
+Input: 'vry??' 
+	 Sequence size: 3
+Input: '?brvo?' 
+	 Sequence size: 4
+Input: 'v?v??b?' 
+	 Sequence size: 2
+Input: '???b?o?' 
+	 Sequence size: 3
+Input: '?g?v?g?' 
+	 Sequence size: 3
+Input: '?' 
+	 Sequence size: 1
+Input: '??r??' 
+	 Sequence size: 1
+Input: 'o' 
+	 Sequence size: 1
+Input: 'rb' 
+	 Sequence size: 2
+Input: '?y??' 
+	 Sequence size: 1
+Input: '??oro?y' 
+	 Sequence size: 5
+Input: '?o?y' 
+	 Sequence size: 3
+Input: 'v?' 
+	 Sequence size: 1
+Input: '?v?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'ryg??' 
+	 Sequence size: 3
+Input: 'o??bb' 
+	 Sequence size: 5
+Input: 'rrg??' 
+	 Sequence size: 3
+Input: '?b' 
+	 Sequence size: 1
+Input: '?goo?v' 
+	 Sequence size: 5
+Input: 'v?' 
+	 Sequence size: 1
+Input: '???v?o' 
+	 Sequence size: 3
+Input: '??' 
+	 Sequence size: 1
+Input: '??o??' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'b?v?' 
+	 Sequence size: 3
+Input: '???o' 
+	 Sequence size: 1
+Input: '???ryo' 
+	 Sequence size: 3
+Input: '?voo???' 
+	 Sequence size: 3
+Input: '?oo' 
+	 Sequence size: 1
+Input: '?rg' 
+	 Sequence size: 2
+Input: 'yy' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '???g' 
+	 Sequence size: 1
+Input: '???o' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '????o' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'o?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '??g??r?' 
+	 Sequence size: 2
+Input: '?r' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'r??' 
+	 Sequence size: 1
+Input: '??o?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?rb???' 
+	 Sequence size: 2
+Input: '?r' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'b' 
+	 Sequence size: 1
+Input: 'o?yr?b' 
+	 Sequence size: 4
+Input: 'vo???' 
+	 Sequence size: 2
+Input: '????' 
+	 Sequence size: 1
+Input: '????bb' 
+	 Sequence size: 1
+Input: 'v???vo' 
+	 Sequence size: 2
+Input: '????' 
+	 Sequence size: 1
+Input: '??v??y?' 
+	 Sequence size: 2
+Input: 'o?b??r?' 
+	 Sequence size: 4
+Input: '?' 
+	 Sequence size: 1
+Input: 'g?????' 
+	 Sequence size: 1
+Input: '?r???y' 
+	 Sequence size: 3
+Input: 'by?' 
+	 Sequence size: 2
+Input: '?b' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '?y???r' 
+	 Sequence size: 3
+Input: '????b' 
+	 Sequence size: 1
+Input: '?g???' 
+	 Sequence size: 1
+Input: '????r' 
+	 Sequence size: 1
+Input: 'b???ov?' 
+	 Sequence size: 3
+Input: '???' 
+	 Sequence size: 1
+Input: '?or?g?g' 
+	 Sequence size: 6
+Input: '?o????' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'b?' 
+	 Sequence size: 1
+Input: '?????bv' 
+	 Sequence size: 2
+Input: '?r????r' 
+	 Sequence size: 1
+Input: '??r???' 
+	 Sequence size: 1
+Input: 'grbv??y' 
+	 Sequence size: 7
+Input: '???' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '??????o' 
+	 Sequence size: 1
+Input: 'ov' 
+	 Sequence size: 2
+Input: '?g' 
+	 Sequence size: 1
+Input: '??v' 
+	 Sequence size: 1
+Input: 'r?g????' 
+	 Sequence size: 3
+Input: '?r?r?' 
+	 Sequence size: 1
+Input: '??b??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'y' 
+	 Sequence size: 1
+Input: 'r???v' 
+	 Sequence size: 3
+Input: '?' 
+	 Sequence size: 1
+Input: '?g????' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '??g?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '???go?' 
+	 Sequence size: 2
+Input: '???o?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?b??o' 
+	 Sequence size: 2
+Input: 'v?' 
+	 Sequence size: 1
+Input: '?b???' 
+	 Sequence size: 1
+Input: '??y' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '???o?' 
+	 Sequence size: 1
+Input: 'g?' 
+	 Sequence size: 1
+Input: '????o?' 
+	 Sequence size: 1
+Input: 'r???' 
+	 Sequence size: 1
+Input: '?y' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: 'r' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '?????b?' 
+	 Sequence size: 1
+Input: '?r?yr' 
+	 Sequence size: 3
+Input: '??????' 
+	 Sequence size: 1
+Input: 'v?????' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '?yvy' 
+	 Sequence size: 2
+Input: '?o?b??' 
+	 Sequence size: 3
+Input: 'y?????' 
+	 Sequence size: 1
+Input: '?go???' 
+	 Sequence size: 2
+Input: 'v' 
+	 Sequence size: 1
+Input: '???r' 
+	 Sequence size: 1
+Input: '??r' 
+	 Sequence size: 1
+Input: 'yyr' 
+	 Sequence size: 3
+Input: '?' 
+	 Sequence size: 1
+Input: 'ov????' 
+	 Sequence size: 2
+Input: '??y' 
+	 Sequence size: 1
+Input: 'gg?yr' 
+	 Sequence size: 5
+Input: '??' 
+	 Sequence size: 1
+Input: '??gv??' 
+	 Sequence size: 2
+Input: '?????y' 
+	 Sequence size: 1
+Input: '?r???r?' 
+	 Sequence size: 1
+Input: '?b??' 
+	 Sequence size: 1
+Input: 'o???r?' 
+	 Sequence size: 3
+Input: '?o' 
+	 Sequence size: 1
+Input: 'v' 
+	 Sequence size: 1
+Input: '????r??' 
+	 Sequence size: 1
+Input: 'o' 
+	 Sequence size: 1
+Input: 'r????' 
+	 Sequence size: 1
+Input: '??y?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?oy' 
+	 Sequence size: 2
+Input: '??y??' 
+	 Sequence size: 1
+Input: 'o???' 
+	 Sequence size: 1
+Input: 'g?y??' 
+	 Sequence size: 3
+Input: 'b??' 
+	 Sequence size: 1
+Input: '??v???' 
+	 Sequence size: 1
+Input: 'b' 
+	 Sequence size: 1
+Input: '??????' 
+	 Sequence size: 1
+Input: '???????' 
+	 Sequence size: 1
+Input: '??v????' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '??y???' 
+	 Sequence size: 1
+Input: '??or??g' 
+	 Sequence size: 5
+Input: '?' 
+	 Sequence size: 1
+Input: '???????' 
+	 Sequence size: 1
+Input: '???b?' 
+	 Sequence size: 1
+Input: '??g?v?r' 
+	 Sequence size: 3
+Input: '?o????' 
+	 Sequence size: 1
+Input: '?vb?' 
+	 Sequence size: 2
+Input: '???bvr' 
+	 Sequence size: 3
+Input: 'o?g?b??' 
+	 Sequence size: 3
+Input: 'o?' 
+	 Sequence size: 1
+Input: '??o?rv?' 
+	 Sequence size: 4
+Input: 'o?gy' 
+	 Sequence size: 4
+Input: '?' 
+	 Sequence size: 1
+Input: 'y?' 
+	 Sequence size: 1
+Input: 'y??by?' 
+	 Sequence size: 2
+Input: 'ry?b' 
+	 Sequence size: 4
+Input: '???ryo?' 
+	 Sequence size: 3
+Input: '??' 
+	 Sequence size: 1
+Input: '???b??' 
+	 Sequence size: 1
+Input: 'g' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?o?????' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '????gr?' 
+	 Sequence size: 2
+Input: '??oo' 
+	 Sequence size: 1
+Input: 'br??b' 
+	 Sequence size: 2
+Input: '?v??' 
+	 Sequence size: 1
+Input: 'o????' 
+	 Sequence size: 1
+Input: 'rg' 
+	 Sequence size: 2
+Input: '?yr?o' 
+	 Sequence size: 4
+Input: '?rb?' 
+	 Sequence size: 2
+Input: '??????y' 
+	 Sequence size: 1
+Input: '??????' 
+	 Sequence size: 1
+Input: '???g' 
+	 Sequence size: 1
+Input: '????vv' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '?g?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?????y?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: 'b?g??' 
+	 Sequence size: 3
+Input: 'g??o' 
+	 Sequence size: 2
+Input: '?bob?y' 
+	 Sequence size: 5
+Input: 'vr????' 
+	 Sequence size: 2
+Input: 'o?g???r' 
+	 Sequence size: 5
+Input: 'y??bgv' 
+	 Sequence size: 6
+Input: 'r' 
+	 Sequence size: 1
+Input: 'b?' 
+	 Sequence size: 1
+Input: 'vo' 
+	 Sequence size: 2
+Input: '??yb' 
+	 Sequence size: 2
+Input: '??v?' 
+	 Sequence size: 1
+Input: 'v' 
+	 Sequence size: 1
+Input: 'v' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'r' 
+	 Sequence size: 1
+Input: 'v?yrvb' 
+	 Sequence size: 4
+Input: '?by????' 
+	 Sequence size: 2
+Input: 'or?' 
+	 Sequence size: 2
+Input: 'r?g??' 
+	 Sequence size: 3
+Input: '?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'oov????' 
+	 Sequence size: 3
+Input: 'o' 
+	 Sequence size: 1
+Input: '?y' 
+	 Sequence size: 1
+Input: '?y??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?g?' 
+	 Sequence size: 1
+Input: '??r' 
+	 Sequence size: 1
+Input: '?g??' 
+	 Sequence size: 1
+Input: '????ov' 
+	 Sequence size: 2
+Input: 'y?b?' 
+	 Sequence size: 3
+Input: '?????' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '??bo??' 
+	 Sequence size: 2
+Input: 'rvy' 
+	 Sequence size: 3
+Input: '?y?g' 
+	 Sequence size: 3
+Input: 'g??' 
+	 Sequence size: 1
+Input: '??????' 
+	 Sequence size: 1
+Input: '?yg' 
+	 Sequence size: 2
+Input: 'b?b' 
+	 Sequence size: 1
+Input: 'o?' 
+	 Sequence size: 1
+Input: '?r??' 
+	 Sequence size: 1
+Input: '?g?????' 
+	 Sequence size: 1
+Input: '??????' 
+	 Sequence size: 1
+Input: '?y???' 
+	 Sequence size: 1
+Input: '??????v' 
+	 Sequence size: 1
+Input: '?og' 
+	 Sequence size: 2
+Input: '??v?r' 
+	 Sequence size: 3
+Input: 'v??o?ov' 
+	 Sequence size: 2
+Input: '?vog??' 
+	 Sequence size: 3
+Input: '??o' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'r??' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?????r' 
+	 Sequence size: 1
+Input: 'r??' 
+	 Sequence size: 1
+Input: 'vb??' 
+	 Sequence size: 2
+Input: 'r?r?' 
+	 Sequence size: 1
+Input: '???yy' 
+	 Sequence size: 1
+Input: 'ro???' 
+	 Sequence size: 2
+Input: 'y??yv??' 
+	 Sequence size: 3
+Input: 'y??o?' 
+	 Sequence size: 2
+Input: 'v' 
+	 Sequence size: 1
+Input: '????b' 
+	 Sequence size: 1
+Input: 'v??o?yr' 
+	 Sequence size: 4
+Input: '?rb?y??' 
+	 Sequence size: 4
+Input: 'g??????' 
+	 Sequence size: 1
+Input: '?g????' 
+	 Sequence size: 1
+Input: 'y??' 
+	 Sequence size: 1
+Input: '?g??b' 
+	 Sequence size: 2
+Input: 'v???' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: 'o?yoy?g' 
+	 Sequence size: 5
+Input: 'b?ro' 
+	 Sequence size: 4
+Input: '???' 
+	 Sequence size: 1
+Input: '?b?y???' 
+	 Sequence size: 3
+Input: 'rv' 
+	 Sequence size: 2
+Input: 'ory???' 
+	 Sequence size: 3
+Input: 'og?' 
+	 Sequence size: 2
+Input: '?b' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '??v?g?' 
+	 Sequence size: 3
+Input: '??' 
+	 Sequence size: 1
+Input: '???v?' 
+	 Sequence size: 1
+Input: 'y' 
+	 Sequence size: 1
+Input: 'bgv' 
+	 Sequence size: 3
+Input: '???' 
+	 Sequence size: 1
+Input: '???????' 
+	 Sequence size: 1
+Input: 'r??y?' 
+	 Sequence size: 2
+Input: 'v??r?r' 
+	 Sequence size: 2
+Input: 'bgv?' 
+	 Sequence size: 3
+Input: '?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '??g?r??' 
+	 Sequence size: 3
+Input: '?' 
+	 Sequence size: 1
+Input: 'b????' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?????oy' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: '?oyv' 
+	 Sequence size: 3
+Input: '???' 
+	 Sequence size: 1
+Input: '?o??' 
+	 Sequence size: 1
+Input: '????b??' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '?g??b?' 
+	 Sequence size: 2
+Input: '?????o' 
+	 Sequence size: 1
+Input: '?r???' 
+	 Sequence size: 1
+Input: 'g???r??' 
+	 Sequence size: 3
+Input: '??r??' 
+	 Sequence size: 1
+Input: '??v???' 
+	 Sequence size: 1
+Input: '????g??' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '????go' 
+	 Sequence size: 2
+Input: 'y???' 
+	 Sequence size: 1
+Input: 'r???o?' 
+	 Sequence size: 3
+Input: 'g?b?' 
+	 Sequence size: 3
+Input: '?yy' 
+	 Sequence size: 1
+Input: 'o' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'govo?y' 
+	 Sequence size: 6
+Input: 'y?????' 
+	 Sequence size: 1
+Input: '?o' 
+	 Sequence size: 1
+Input: 'y?' 
+	 Sequence size: 1
+Input: '??????' 
+	 Sequence size: 1
+Input: '???????' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'y??v' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: 'gyb' 
+	 Sequence size: 3
+Input: 'v??????' 
+	 Sequence size: 1
+Input: 'vg?yoyo' 
+	 Sequence size: 7
+Input: 'gr' 
+	 Sequence size: 2
+Input: '???v?v?' 
+	 Sequence size: 1
+Input: 'r?????' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: '??????' 
+	 Sequence size: 1
+Input: '?o?y?' 
+	 Sequence size: 3
+Input: '??' 
+	 Sequence size: 1
+Input: '??gv?' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: '??rvg?' 
+	 Sequence size: 3
+Input: 'br' 
+	 Sequence size: 2
+Input: '?r' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'r??b?g?' 
+	 Sequence size: 4
+Input: '??g' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'y????o' 
+	 Sequence size: 2
+Input: 'yoyr??' 
+	 Sequence size: 4
+Input: '???ry??' 
+	 Sequence size: 2
+Input: 'vg?y' 
+	 Sequence size: 4
+Input: '??' 
+	 Sequence size: 1
+Input: '??????' 
+	 Sequence size: 1
+Input: '?o?y??' 
+	 Sequence size: 3
+Input: '?v??b??' 
+	 Sequence size: 2
+Input: '?g' 
+	 Sequence size: 1
+Input: '?r' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: 'y?' 
+	 Sequence size: 1
+Input: 'r??' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: 'bo???bo' 
+	 Sequence size: 5
+Input: 'b?bo???' 
+	 Sequence size: 2
+Input: 'g???' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: 'y????' 
+	 Sequence size: 1
+Input: '???v??b' 
+	 Sequence size: 2
+Input: '???b' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: 'byob??' 
+	 Sequence size: 3
+Input: 'b?vo' 
+	 Sequence size: 4
+Input: 'bbbg' 
+	 Sequence size: 4
+Input: '????v??' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: '?????v' 
+	 Sequence size: 1
+Input: '?b??' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '??r??' 
+	 Sequence size: 1
+Input: 'b??????' 
+	 Sequence size: 1
+Input: '????v??' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: '?g???' 
+	 Sequence size: 1
+Input: 'g??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '??????b' 
+	 Sequence size: 1
+Input: 'v' 
+	 Sequence size: 1
+Input: 'o' 
+	 Sequence size: 1
+Input: '????b' 
+	 Sequence size: 1
+Input: 'rv?' 
+	 Sequence size: 2
+Input: '???' 
+	 Sequence size: 1
+Input: '?g?o???' 
+	 Sequence size: 3
+Input: 'r' 
+	 Sequence size: 1
+Input: 'g' 
+	 Sequence size: 1
+Input: '??b??v?' 
+	 Sequence size: 2
+Input: 'rvo' 
+	 Sequence size: 3
+Input: 'v??r?' 
+	 Sequence size: 2
+Input: 'ggv' 
+	 Sequence size: 3
+Input: '???vy' 
+	 Sequence size: 2
+Input: '??' 
+	 Sequence size: 1
+Input: '????y' 
+	 Sequence size: 1
+Input: '?v???' 
+	 Sequence size: 1
+Input: 'g' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '???b' 
+	 Sequence size: 1
+Input: 'r' 
+	 Sequence size: 1
+Input: '??y??' 
+	 Sequence size: 1
+Input: '?by' 
+	 Sequence size: 2
+Input: '?g' 
+	 Sequence size: 1
+Input: '??r??' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: 'or?' 
+	 Sequence size: 2
+Input: '?y?' 
+	 Sequence size: 1
+Input: 'o??b??' 
+	 Sequence size: 2
+Input: 'o' 
+	 Sequence size: 1
+Input: '?????b?' 
+	 Sequence size: 1
+Input: 'yy' 
+	 Sequence size: 1
+Input: 'o??????' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'y????' 
+	 Sequence size: 1
+Input: '???b??' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: 'o???' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: 'ovy?' 
+	 Sequence size: 3
+Input: '???g?ry' 
+	 Sequence size: 4
+Input: 'o?' 
+	 Sequence size: 1
+Input: '?????g' 
+	 Sequence size: 1
+Input: 'rybr??' 
+	 Sequence size: 3
+Input: '?' 
+	 Sequence size: 1
+Input: '?vbg' 
+	 Sequence size: 3
+Input: 'o' 
+	 Sequence size: 1
+Input: 'b?' 
+	 Sequence size: 1
+Input: '?gg??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?r?' 
+	 Sequence size: 1
+Input: 'y??' 
+	 Sequence size: 1
+Input: '??g??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '??g????' 
+	 Sequence size: 1
+Input: '?o' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '??r??r?' 
+	 Sequence size: 1
+Input: '??????v' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'y?grv?r' 
+	 Sequence size: 5
+Input: '?bv??' 
+	 Sequence size: 2
+Input: '??v????' 
+	 Sequence size: 1
+Input: '?yv??g' 
+	 Sequence size: 5
+Input: 'b??b' 
+	 Sequence size: 1
+Input: '???r??' 
+	 Sequence size: 1
+Input: 'g?r????' 
+	 Sequence size: 3
+Input: '??v' 
+	 Sequence size: 1
+Input: 'v?b' 
+	 Sequence size: 3
+Input: '?????r' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: 'yr' 
+	 Sequence size: 2
+Input: 'r??' 
+	 Sequence size: 1
+Input: 'rb?' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: '??r??' 
+	 Sequence size: 1
+Input: '???g??' 
+	 Sequence size: 1
+Input: '??g' 
+	 Sequence size: 1
+Input: '?r?o?' 
+	 Sequence size: 3
+Input: '???yg' 
+	 Sequence size: 2
+Input: 'gy??o' 
+	 Sequence size: 5
+Input: 'v???' 
+	 Sequence size: 1
+Input: 'v' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'o?r' 
+	 Sequence size: 3
+Input: '???b???' 
+	 Sequence size: 1
+Input: '???v?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'rb?' 
+	 Sequence size: 2
+Input: '???b?o' 
+	 Sequence size: 3
+Input: 'g???' 
+	 Sequence size: 1
+Input: 'b??g??' 
+	 Sequence size: 2
+Input: '?o???' 
+	 Sequence size: 1
+Input: '???oyb' 
+	 Sequence size: 3
+Input: 'go?' 
+	 Sequence size: 2
+Input: '?rv' 
+	 Sequence size: 2
+Input: '????' 
+	 Sequence size: 1
+Input: '?o???' 
+	 Sequence size: 1
+Input: '?r??' 
+	 Sequence size: 1
+Input: '???vo' 
+	 Sequence size: 2
+Input: '?r?????' 
+	 Sequence size: 1
+Input: 'ob?' 
+	 Sequence size: 2
+Input: '??y??' 
+	 Sequence size: 1
+Input: '?g????' 
+	 Sequence size: 1
+Input: 'vy?' 
+	 Sequence size: 2
+Input: 'y' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: 'b?o?' 
+	 Sequence size: 3
+Input: '?r??' 
+	 Sequence size: 1
+Input: 'v' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: '?vov?v?' 
+	 Sequence size: 2
+Input: 'o?' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '??v?' 
+	 Sequence size: 1
+Input: '?y?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'o??????' 
+	 Sequence size: 1
+Input: '??b??' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: '?vo?v?' 
+	 Sequence size: 3
+Input: 'gy???v?' 
+	 Sequence size: 3
+Input: '????' 
+	 Sequence size: 1
+Input: 'r???y' 
+	 Sequence size: 3
+Input: '???go?' 
+	 Sequence size: 2
+Input: 'o?y?' 
+	 Sequence size: 3
+Input: 'o' 
+	 Sequence size: 1
+Input: '?ry' 
+	 Sequence size: 2
+Input: '?????y' 
+	 Sequence size: 1
+Input: '???b??' 
+	 Sequence size: 1
+Input: '????g?' 
+	 Sequence size: 1
+Input: '??r?' 
+	 Sequence size: 1
+Input: 'b??y?' 
+	 Sequence size: 2
+Input: 'v' 
+	 Sequence size: 1
+Input: '????o??' 
+	 Sequence size: 1
+Input: '?????y' 
+	 Sequence size: 1
+Input: '?y????v' 
+	 Sequence size: 2
+Input: 'or?r??' 
+	 Sequence size: 2
+Input: '?o' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '??v?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?b' 
+	 Sequence size: 1
+Input: 'gg?v???' 
+	 Sequence size: 4
+Input: 'yr?o???' 
+	 Sequence size: 4
+Input: '?v?g?' 
+	 Sequence size: 3
+Input: 'v' 
+	 Sequence size: 1
+Input: 'g??gy' 
+	 Sequence size: 3
+Input: 'b' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'byy' 
+	 Sequence size: 3
+Input: 'o????b?' 
+	 Sequence size: 2
+Input: '??' 
+	 Sequence size: 1
+Input: 'r??' 
+	 Sequence size: 1
+Input: 'g' 
+	 Sequence size: 1
+Input: '??b' 
+	 Sequence size: 1
+Input: '??ry??' 
+	 Sequence size: 2
+Input: '??vr?o' 
+	 Sequence size: 4
+Input: '?' 
+	 Sequence size: 1
+Input: '?v?????' 
+	 Sequence size: 1
+Input: 'ygg?by' 
+	 Sequence size: 5
+Input: '??y' 
+	 Sequence size: 1
+Input: '?by' 
+	 Sequence size: 2
+Input: '?o' 
+	 Sequence size: 1
+Input: 'o?r???' 
+	 Sequence size: 3
+Input: '???' 
+	 Sequence size: 1
+Input: 'ry???y' 
+	 Sequence size: 2
+Input: '?v???v' 
+	 Sequence size: 1
+Input: 'b???' 
+	 Sequence size: 1
+Input: '?y' 
+	 Sequence size: 1
+Input: 'g?' 
+	 Sequence size: 1
+Input: '?r?' 
+	 Sequence size: 1
+Input: '?ob?b??' 
+	 Sequence size: 2
+Input: '?b' 
+	 Sequence size: 1
+Input: 'y????' 
+	 Sequence size: 1
+Input: 'b' 
+	 Sequence size: 1
+Input: 'g??r?' 
+	 Sequence size: 2
+Input: 'vv????' 
+	 Sequence size: 1
+Input: 'gbg??' 
+	 Sequence size: 2
+Input: '?b??' 
+	 Sequence size: 1
+Input: '???y' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '?ry?r?' 
+	 Sequence size: 3
+Input: '??' 
+	 Sequence size: 1
+Input: 'o?' 
+	 Sequence size: 1
+Input: 'ygv?y' 
+	 Sequence size: 4
+Input: '??v?g?' 
+	 Sequence size: 3
+Input: '?r?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '??v??' 
+	 Sequence size: 1
+Input: '?v???br' 
+	 Sequence size: 3
+Input: '?' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '??b?v??' 
+	 Sequence size: 3
+Input: 'gv' 
+	 Sequence size: 2
+Input: '???' 
+	 Sequence size: 1
+Input: 'b??' 
+	 Sequence size: 1
+Input: 'g?vvv?' 
+	 Sequence size: 5
+Input: 'yr?' 
+	 Sequence size: 2
+Input: 'g?b??' 
+	 Sequence size: 3
+Input: 'g' 
+	 Sequence size: 1
+Input: '??v??' 
+	 Sequence size: 1
+Input: '??o?o' 
+	 Sequence size: 1
+Input: '???????' 
+	 Sequence size: 1
+Input: 'v?' 
+	 Sequence size: 1
+Input: 'g?' 
+	 Sequence size: 1
+Input: '??r' 
+	 Sequence size: 1
+Input: '??g??' 
+	 Sequence size: 1
+Input: '??g?' 
+	 Sequence size: 1
+Input: '?y' 
+	 Sequence size: 1
+Input: '??vy??' 
+	 Sequence size: 2
+Input: 'rb???y' 
+	 Sequence size: 3
+Input: '??o??' 
+	 Sequence size: 1
+Input: '???vy' 
+	 Sequence size: 2
+Input: 'o' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '???g?' 
+	 Sequence size: 1
+Input: '?gy?' 
+	 Sequence size: 2
+Input: 'bb?' 
+	 Sequence size: 1
+Input: '?rg?r' 
+	 Sequence size: 3
+Input: '???g??b' 
+	 Sequence size: 2
+Input: '??rb' 
+	 Sequence size: 2
+Input: 'y?vy' 
+	 Sequence size: 3
+Input: '??g??b' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: 'vo???g?' 
+	 Sequence size: 3
+Input: '?gvvo' 
+	 Sequence size: 4
+Input: '??' 
+	 Sequence size: 1
+Input: '?bvo??' 
+	 Sequence size: 3
+Input: '???' 
+	 Sequence size: 1
+Input: 'v???y??' 
+	 Sequence size: 3
+Input: '????b' 
+	 Sequence size: 1
+Input: '??vr?' 
+	 Sequence size: 2
+Input: '??' 
+	 Sequence size: 1
+Input: '?b?r??' 
+	 Sequence size: 3
+Input: 'gr???' 
+	 Sequence size: 2
+Input: '?ro?' 
+	 Sequence size: 2
+Input: '???????' 
+	 Sequence size: 1
+Input: 'o?y?b' 
+	 Sequence size: 3
+Input: 'b??' 
+	 Sequence size: 1
+Input: 'y???' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '??g?r?' 
+	 Sequence size: 3
+Input: 'r' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: 'g??' 
+	 Sequence size: 1
+Input: '?o?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'v?y?' 
+	 Sequence size: 3
+Input: '?' 
+	 Sequence size: 1
+Input: '?v??' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '???v?' 
+	 Sequence size: 1
+Input: 'b?b?' 
+	 Sequence size: 1
+Input: '??r??y?' 
+	 Sequence size: 2
+Input: '??' 
+	 Sequence size: 1
+Input: '????b' 
+	 Sequence size: 1
+Input: 'rg??b?' 
+	 Sequence size: 5
+Input: '?vo?r?' 
+	 Sequence size: 4
+Input: '??yv?' 
+	 Sequence size: 2
+Input: '????' 
+	 Sequence size: 1
+Input: 'o?vr' 
+	 Sequence size: 4
+Input: '??v?r' 
+	 Sequence size: 3
+Input: 'g?' 
+	 Sequence size: 1
+Input: 'g' 
+	 Sequence size: 1
+Input: '??r?' 
+	 Sequence size: 1
+Input: 'v?g' 
+	 Sequence size: 3
+Input: 'bbg?b?' 
+	 Sequence size: 3
+Input: 'yro' 
+	 Sequence size: 3
+Input: '?' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: 'v' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '????r??' 
+	 Sequence size: 1
+Input: '?v???' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: 'rr?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '??bo' 
+	 Sequence size: 2
+Input: 'yg??' 
+	 Sequence size: 2
+Input: '??' 
+	 Sequence size: 1
+Input: '?o' 
+	 Sequence size: 1
+Input: 'v?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '???o' 
+	 Sequence size: 1
+Input: 'y' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '??y' 
+	 Sequence size: 1
+Input: '???v??' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '???o?vr' 
+	 Sequence size: 4
+Input: 'o??go' 
+	 Sequence size: 2
+Input: '?r??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '???rv?o' 
+	 Sequence size: 4
+Input: '??bg' 
+	 Sequence size: 2
+Input: '???' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '???bv?' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: 'b????' 
+	 Sequence size: 1
+Input: '??bbo' 
+	 Sequence size: 3
+Input: 'oo??r' 
+	 Sequence size: 5
+Input: '????' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: '?????o' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?vo??o' 
+	 Sequence size: 3
+Input: 'g' 
+	 Sequence size: 1
+Input: 'o' 
+	 Sequence size: 1
+Input: '??g???' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?y?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '??????' 
+	 Sequence size: 1
+Input: '??v?' 
+	 Sequence size: 1
+Input: 'yr??g' 
+	 Sequence size: 5
+Input: '??' 
+	 Sequence size: 1
+Input: 'b??????' 
+	 Sequence size: 1
+Input: 'g?y' 
+	 Sequence size: 3
+Input: '?or?' 
+	 Sequence size: 2
+Input: '??o??b' 
+	 Sequence size: 2
+Input: 'ogryo??' 
+	 Sequence size: 4
+Input: '??????' 
+	 Sequence size: 1
+Input: 'yg' 
+	 Sequence size: 2
+Input: '?r?obo?' 
+	 Sequence size: 5
+Input: '????' 
+	 Sequence size: 1
+Input: '?y???' 
+	 Sequence size: 1
+Input: 'g??' 
+	 Sequence size: 1
+Input: '??g' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?y?' 
+	 Sequence size: 1
+Input: 'g?r??' 
+	 Sequence size: 3
+Input: '???y?o?' 
+	 Sequence size: 3
+Input: '?v??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '???rr??' 
+	 Sequence size: 1
+Input: 'rb????' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?y' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'v??' 
+	 Sequence size: 1
+Input: 'b???' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '????y' 
+	 Sequence size: 1
+Input: 'r' 
+	 Sequence size: 1
+Input: 'o' 
+	 Sequence size: 1
+Input: '??y' 
+	 Sequence size: 1
+Input: '??rb' 
+	 Sequence size: 2
+Input: '????g' 
+	 Sequence size: 1
+Input: 'o??gb?' 
+	 Sequence size: 5
+Input: '??b?b' 
+	 Sequence size: 1
+Input: 'g????b' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: 'r?????' 
+	 Sequence size: 1
+Input: 'o??' 
+	 Sequence size: 1
+Input: '???b??' 
+	 Sequence size: 1
+Input: 'r?o???' 
+	 Sequence size: 3
+Input: '?gby?' 
+	 Sequence size: 3
+Input: 'r??b??' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: '?bg' 
+	 Sequence size: 2
+Input: '?b????r' 
+	 Sequence size: 2
+Input: 'rg????' 
+	 Sequence size: 2
+Input: '??g???' 
+	 Sequence size: 1
+Input: 'b??g?' 
+	 Sequence size: 2
+Input: '?yyr??' 
+	 Sequence size: 3
+Input: '?' 
+	 Sequence size: 1
+Input: 'r?g?' 
+	 Sequence size: 3
+Input: 'o?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'v' 
+	 Sequence size: 1
+Input: '?????b' 
+	 Sequence size: 1
+Input: '??????' 
+	 Sequence size: 1
+Input: '??b???' 
+	 Sequence size: 1
+Input: '??g?' 
+	 Sequence size: 1
+Input: '?y??' 
+	 Sequence size: 1
+Input: 'o??b??' 
+	 Sequence size: 2
+Input: 'r' 
+	 Sequence size: 1
+Input: 'g??????' 
+	 Sequence size: 1
+Input: 'g??' 
+	 Sequence size: 1
+Input: '?r??g' 
+	 Sequence size: 2
+Input: 'r??y??' 
+	 Sequence size: 2
+Input: '??????b' 
+	 Sequence size: 1
+Input: '?yo??' 
+	 Sequence size: 2
+Input: '?ov' 
+	 Sequence size: 2
+Input: '??y???' 
+	 Sequence size: 1
+Input: 'r???y??' 
+	 Sequence size: 3
+Input: '?????b' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: '???vr' 
+	 Sequence size: 2
+Input: 'o???' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '???o' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: 'r??' 
+	 Sequence size: 1
+Input: '???o' 
+	 Sequence size: 1
+Input: '??o' 
+	 Sequence size: 1
+Input: 'g' 
+	 Sequence size: 1
+Input: 'o??b' 
+	 Sequence size: 2
+Input: 'g???' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'g??' 
+	 Sequence size: 1
+Input: 'o?' 
+	 Sequence size: 1
+Input: '?o' 
+	 Sequence size: 1
+Input: 'vv??' 
+	 Sequence size: 1
+Input: '??r' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'g???' 
+	 Sequence size: 1
+Input: '??o' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'yvo??y' 
+	 Sequence size: 5
+Input: '??' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'go??boo' 
+	 Sequence size: 7
+Input: 'y??' 
+	 Sequence size: 1
+Input: 'gg' 
+	 Sequence size: 1
+Input: '???ry??' 
+	 Sequence size: 2
+Input: '??v??' 
+	 Sequence size: 1
+Input: 'o?????g' 
+	 Sequence size: 4
+Input: '?????' 
+	 Sequence size: 1
+Input: 'r????' 
+	 Sequence size: 1
+Input: '?y?' 
+	 Sequence size: 1
+Input: '??vg?' 
+	 Sequence size: 2
+Input: 'v????' 
+	 Sequence size: 1
+Input: '?ro?r' 
+	 Sequence size: 3
+Input: 'v?y?oo?' 
+	 Sequence size: 6
+Input: '???v' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'v???v' 
+	 Sequence size: 1
+Input: 'b??v' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: '?bvy??' 
+	 Sequence size: 3
+Input: '??' 
+	 Sequence size: 1
+Input: '?b??r?' 
+	 Sequence size: 2
+Input: '?r' 
+	 Sequence size: 1
+Input: '??vb?' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: '?ry??' 
+	 Sequence size: 2
+Input: '????v??' 
+	 Sequence size: 1
+Input: '?v???' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'rv?' 
+	 Sequence size: 2
+Input: 'g?' 
+	 Sequence size: 1
+Input: 'gb?' 
+	 Sequence size: 2
+Input: 'r???b?b' 
+	 Sequence size: 5
+Input: '???r' 
+	 Sequence size: 1
+Input: 'rb?' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: '?g?vv?y' 
+	 Sequence size: 4
+Input: 'r?' 
+	 Sequence size: 1
+Input: '?oo??' 
+	 Sequence size: 1
+Input: '????g??' 
+	 Sequence size: 1
+Input: 'oov???o' 
+	 Sequence size: 3
+Input: '??ro' 
+	 Sequence size: 2
+Input: '?o?????' 
+	 Sequence size: 1
+Input: 'o????' 
+	 Sequence size: 1
+Input: '?????b?' 
+	 Sequence size: 1
+Input: '??o' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: '?r?????' 
+	 Sequence size: 1
+Input: 'o?o?' 
+	 Sequence size: 1
+Input: '??????' 
+	 Sequence size: 1
+Input: '?v?o???' 
+	 Sequence size: 3
+Input: '?rv' 
+	 Sequence size: 2
+Input: '?????' 
+	 Sequence size: 1
+Input: '??y????' 
+	 Sequence size: 1
+Input: '?by' 
+	 Sequence size: 2
+Input: 'o?br???' 
+	 Sequence size: 4
+Input: 'o?o?y?' 
+	 Sequence size: 3
+Input: '??y???' 
+	 Sequence size: 1
+Input: 'og' 
+	 Sequence size: 2
+Input: 'b???y??' 
+	 Sequence size: 3
+Input: 'v?y???' 
+	 Sequence size: 3
+Input: '????y?' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '?y' 
+	 Sequence size: 1
+Input: '?????v?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '????o??' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'v??' 
+	 Sequence size: 1
+Input: '???g???' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'y???' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?bgy' 
+	 Sequence size: 3
+Input: '??g????' 
+	 Sequence size: 1
+Input: 'o' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '?b?' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: 'gb' 
+	 Sequence size: 2
+Input: '???????' 
+	 Sequence size: 1
+Input: 'r??' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: 'r??r?' 
+	 Sequence size: 1
+Input: 'o?????' 
+	 Sequence size: 1
+Input: '???o' 
+	 Sequence size: 1
+Input: 'vv??' 
+	 Sequence size: 1
+Input: '??g' 
+	 Sequence size: 1
+Input: '?b?ryy' 
+	 Sequence size: 5
+Input: 'g??' 
+	 Sequence size: 1
+Input: 'gv???' 
+	 Sequence size: 2
+Input: '?o??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '??g??' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'v??r' 
+	 Sequence size: 2
+Input: 'r?' 
+	 Sequence size: 1
+Input: '????r?' 
+	 Sequence size: 1
+Input: '??????' 
+	 Sequence size: 1
+Input: 'rv' 
+	 Sequence size: 2
+Input: '????v' 
+	 Sequence size: 1
+Input: 'ry?y' 
+	 Sequence size: 2
+Input: 'g' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?????go' 
+	 Sequence size: 2
+Input: '?ybb?' 
+	 Sequence size: 3
+Input: '?by' 
+	 Sequence size: 2
+Input: 'y' 
+	 Sequence size: 1
+Input: '?r?b' 
+	 Sequence size: 3
+Input: '??' 
+	 Sequence size: 1
+Input: '???y?' 
+	 Sequence size: 1
+Input: '?y??b' 
+	 Sequence size: 2
+Input: 'r?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '???gvr' 
+	 Sequence size: 3
+Input: 'or??y' 
+	 Sequence size: 5
+Input: '?' 
+	 Sequence size: 1
+Input: '??o?y??' 
+	 Sequence size: 3
+Input: 'by??y??' 
+	 Sequence size: 3
+Input: 'b??v?b?' 
+	 Sequence size: 4
+Input: 'rv' 
+	 Sequence size: 2
+Input: 'v??o?b' 
+	 Sequence size: 4
+Input: '???' 
+	 Sequence size: 1
+Input: '????o??' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: 'o?' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: 'o?b?g' 
+	 Sequence size: 3
+Input: '?y???vv' 
+	 Sequence size: 3
+Input: 'oyb???v' 
+	 Sequence size: 7
+Input: '????o' 
+	 Sequence size: 1
+Input: '?or??' 
+	 Sequence size: 2
+Input: '?b?o??' 
+	 Sequence size: 3
+Input: '?r' 
+	 Sequence size: 1
+Input: '?y??v?' 
+	 Sequence size: 2
+Input: '??b??r' 
+	 Sequence size: 2
+Input: '?g?b??o' 
+	 Sequence size: 4
+Input: 'obv?g' 
+	 Sequence size: 5
+Input: 'ry???' 
+	 Sequence size: 2
+Input: '??g' 
+	 Sequence size: 1
+Input: '???y??r' 
+	 Sequence size: 2
+Input: '?vvrvb' 
+	 Sequence size: 5
+Input: 'yv??' 
+	 Sequence size: 2
+Input: 'g?b???' 
+	 Sequence size: 3
+Input: '?' 
+	 Sequence size: 1
+Input: '?b' 
+	 Sequence size: 1
+Input: '????gv?' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: '???????' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'g?' 
+	 Sequence size: 1
+Input: '?vvgo??' 
+	 Sequence size: 4
+Input: 'g??y??' 
+	 Sequence size: 2
+Input: 'oy?' 
+	 Sequence size: 2
+Input: 'y?' 
+	 Sequence size: 1
+Input: 'ogg?v?' 
+	 Sequence size: 5
+Input: '????' 
+	 Sequence size: 1
+Input: '??ggv' 
+	 Sequence size: 3
+Input: '?vo?' 
+	 Sequence size: 2
+Input: '?v??' 
+	 Sequence size: 1
+Input: '?v???o' 
+	 Sequence size: 3
+Input: '?vy????' 
+	 Sequence size: 2
+Input: '??????' 
+	 Sequence size: 1
+Input: '???????' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '??v' 
+	 Sequence size: 1
+Input: 'gg?' 
+	 Sequence size: 1
+Input: '?g????' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '?r????' 
+	 Sequence size: 1
+Input: '??????' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: 'v?y' 
+	 Sequence size: 3
+Input: '?' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: 'vog?' 
+	 Sequence size: 3
+Input: 'g????' 
+	 Sequence size: 1
+Input: 'v??v??' 
+	 Sequence size: 1
+Input: 'bv?gb?' 
+	 Sequence size: 4
+Input: '??ov???' 
+	 Sequence size: 2
+Input: '??b' 
+	 Sequence size: 1
+Input: '???b?v' 
+	 Sequence size: 3
+Input: '???' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'gb??' 
+	 Sequence size: 2
+Input: 'r?g???' 
+	 Sequence size: 3
+Input: 'y??' 
+	 Sequence size: 1
+Input: 'yb?v' 
+	 Sequence size: 4
+Input: 'rgy??' 
+	 Sequence size: 3
+Input: '????o' 
+	 Sequence size: 1
+Input: 'rv' 
+	 Sequence size: 2
+Input: 'yoy????' 
+	 Sequence size: 2
+Input: 'o??yr??' 
+	 Sequence size: 5
+Input: '?o?????' 
+	 Sequence size: 1
+Input: '???o?o' 
+	 Sequence size: 1
+Input: 'g?y?v??' 
+	 Sequence size: 3
+Input: '???g' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '??oov?' 
+	 Sequence size: 3
+Input: '?????' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?v?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?y?r?' 
+	 Sequence size: 3
+Input: '?' 
+	 Sequence size: 1
+Input: '????b' 
+	 Sequence size: 1
+Input: '????y?' 
+	 Sequence size: 1
+Input: '??r?v' 
+	 Sequence size: 3
+Input: '??og?' 
+	 Sequence size: 2
+Input: 'o' 
+	 Sequence size: 1
+Input: 'v??oy?' 
+	 Sequence size: 5
+Input: '??g??' 
+	 Sequence size: 1
+Input: '??v??' 
+	 Sequence size: 1
+Input: '??g?b?' 
+	 Sequence size: 3
+Input: '???' 
+	 Sequence size: 1
+Input: '????vog' 
+	 Sequence size: 3
+Input: '???v??' 
+	 Sequence size: 1
+Input: '??vg?rr' 
+	 Sequence size: 5
+Input: '?g?rb?' 
+	 Sequence size: 4
+Input: '??' 
+	 Sequence size: 1
+Input: 'g' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '?vb????' 
+	 Sequence size: 2
+Input: '????r' 
+	 Sequence size: 1
+Input: 'g??????' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?????o' 
+	 Sequence size: 1
+Input: '?y?b' 
+	 Sequence size: 3
+Input: '???' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '??obv?y' 
+	 Sequence size: 5
+Input: 'b??o' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: '??r' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: '??y' 
+	 Sequence size: 1
+Input: '???v' 
+	 Sequence size: 1
+Input: '?vg?' 
+	 Sequence size: 2
+Input: '??????' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?v' 
+	 Sequence size: 1
+Input: '?y????' 
+	 Sequence size: 1
+Input: '??y' 
+	 Sequence size: 1
+Input: '??o??' 
+	 Sequence size: 1
+Input: 'b??' 
+	 Sequence size: 1
+Input: 'gv??g' 
+	 Sequence size: 2
+Input: '?y???' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'v?b' 
+	 Sequence size: 3
+Input: '????vy?' 
+	 Sequence size: 2
+Input: 'g???ov?' 
+	 Sequence size: 3
+Input: '??g?' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '???r??g' 
+	 Sequence size: 2
+Input: 'y??' 
+	 Sequence size: 1
+Input: 'bvyy' 
+	 Sequence size: 4
+Input: 'rv?gy?' 
+	 Sequence size: 5
+Input: '?bb?g' 
+	 Sequence size: 4
+Input: '?vv' 
+	 Sequence size: 1
+Input: 'o?o?o' 
+	 Sequence size: 1
+Input: 'g???' 
+	 Sequence size: 1
+Input: '????o' 
+	 Sequence size: 1
+Input: 'r??g' 
+	 Sequence size: 2
+Input: '?y????' 
+	 Sequence size: 1
+Input: '??????' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'o??' 
+	 Sequence size: 1
+Input: '?????y?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'rv??y?' 
+	 Sequence size: 5
+Input: '?' 
+	 Sequence size: 1
+Input: '??r??v' 
+	 Sequence size: 2
+Input: 'b????' 
+	 Sequence size: 1
+Input: 'vgo??' 
+	 Sequence size: 3
+Input: 'y??????' 
+	 Sequence size: 1
+Input: '??r?rv' 
+	 Sequence size: 2
+Input: '???y??' 
+	 Sequence size: 1
+Input: '??b' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?rvy?v?' 
+	 Sequence size: 3
+Input: '?bo???' 
+	 Sequence size: 2
+Input: '?o?g' 
+	 Sequence size: 3
+Input: '????v' 
+	 Sequence size: 1
+Input: 'ygr?' 
+	 Sequence size: 3
+Input: 'g???y' 
+	 Sequence size: 3
+Input: '?r??y' 
+	 Sequence size: 2
+Input: '?gg' 
+	 Sequence size: 1
+Input: 'o??g' 
+	 Sequence size: 2
+Input: '???' 
+	 Sequence size: 1
+Input: '?o?' 
+	 Sequence size: 1
+Input: '??g??b?' 
+	 Sequence size: 2
+Input: '??' 
+	 Sequence size: 1
+Input: 'yr????' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: 'v????g' 
+	 Sequence size: 2
+Input: '?bog??' 
+	 Sequence size: 3
+Input: '?g???' 
+	 Sequence size: 1
+Input: '?????v?' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: '??????y' 
+	 Sequence size: 1
+Input: 'g?' 
+	 Sequence size: 1
+Input: 'y?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '?o?' 
+	 Sequence size: 1
+Input: 'r???' 
+	 Sequence size: 1
+Input: 'rr??' 
+	 Sequence size: 1
+Input: 'o??gy' 
+	 Sequence size: 5
+Input: 'o' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'v?v?gr?' 
+	 Sequence size: 6
+Input: '???og' 
+	 Sequence size: 2
+Input: '?b??r' 
+	 Sequence size: 2
+Input: '??' 
+	 Sequence size: 1
+Input: 'g?y' 
+	 Sequence size: 3
+Input: 'go?v?' 
+	 Sequence size: 4
+Input: '????' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?ov?' 
+	 Sequence size: 2
+Input: 'g??' 
+	 Sequence size: 1
+Input: '??r' 
+	 Sequence size: 1
+Input: '?grg??v' 
+	 Sequence size: 6
+Input: 'g' 
+	 Sequence size: 1
+Input: '????v?' 
+	 Sequence size: 1
+Input: '?y??' 
+	 Sequence size: 1
+Input: 'v??' 
+	 Sequence size: 1
+Input: 'y' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'o??r?' 
+	 Sequence size: 2
+Input: '???' 
+	 Sequence size: 1
+Input: 'y??' 
+	 Sequence size: 1
+Input: '?yb??o?' 
+	 Sequence size: 5
+Input: '?' 
+	 Sequence size: 1
+Input: 'y?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'o?' 
+	 Sequence size: 1
+Input: 'b?v??' 
+	 Sequence size: 3
+Input: '?o' 
+	 Sequence size: 1
+Input: 'o?' 
+	 Sequence size: 1
+Input: '?g???' 
+	 Sequence size: 1
+Input: '????o??' 
+	 Sequence size: 1
+Input: '???b?br' 
+	 Sequence size: 2
+Input: 'bg?o?r' 
+	 Sequence size: 6
+Input: '??' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'r?b???o' 
+	 Sequence size: 5
+Input: '??ry' 
+	 Sequence size: 2
+Input: 'v?g?ryb' 
+	 Sequence size: 7
+Input: '?v???' 
+	 Sequence size: 1
+Input: '?o' 
+	 Sequence size: 1
+Input: '?gog???' 
+	 Sequence size: 2
+Input: '???' 
+	 Sequence size: 1
+Input: '?b??o' 
+	 Sequence size: 2
+Input: '?b?og?' 
+	 Sequence size: 4
+Input: '???????' 
+	 Sequence size: 1
+Input: '??b' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'o?????' 
+	 Sequence size: 1
+Input: '?r??' 
+	 Sequence size: 1
+Input: 'go' 
+	 Sequence size: 2
+Input: '??' 
+	 Sequence size: 1
+Input: '??bg' 
+	 Sequence size: 2
+Input: 'o?' 
+	 Sequence size: 1
+Input: '??g??vg' 
+	 Sequence size: 2
+Input: '?v' 
+	 Sequence size: 1
+Input: '??b??r' 
+	 Sequence size: 2
+Input: '?r?vy?' 
+	 Sequence size: 4
+Input: '?o????g' 
+	 Sequence size: 2
+Input: 'y?' 
+	 Sequence size: 1
+Input: 'vyg?' 
+	 Sequence size: 3
+Input: '???' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '??b?y' 
+	 Sequence size: 3
+Input: 'r' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'v?' 
+	 Sequence size: 1
+Input: '?g?y?' 
+	 Sequence size: 3
+Input: '???' 
+	 Sequence size: 1
+Input: '?b' 
+	 Sequence size: 1
+Input: '?v' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?g??' 
+	 Sequence size: 1
+Input: 'r?v???' 
+	 Sequence size: 3
+Input: '??o??' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: 'vy?' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: 'gby??' 
+	 Sequence size: 3
+Input: 'y??' 
+	 Sequence size: 1
+Input: 'b?b??r' 
+	 Sequence size: 2
+Input: 'r' 
+	 Sequence size: 1
+Input: '??????' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: '?r??oo' 
+	 Sequence size: 5
+Input: '??y?r?' 
+	 Sequence size: 3
+Input: 'r?o???v' 
+	 Sequence size: 5
+Input: '???' 
+	 Sequence size: 1
+Input: 'r??r?g' 
+	 Sequence size: 3
+Input: 'yb????' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '????b??' 
+	 Sequence size: 1
+Input: '?o?gr??' 
+	 Sequence size: 4
+Input: 'bg' 
+	 Sequence size: 2
+Input: '???o?o' 
+	 Sequence size: 1
+Input: '?r??bo' 
+	 Sequence size: 5
+Input: 'yb??oy?' 
+	 Sequence size: 5
+Input: '??' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?yr?' 
+	 Sequence size: 2
+Input: 'yr?' 
+	 Sequence size: 2
+Input: 'y?o???' 
+	 Sequence size: 3
+Input: '??' 
+	 Sequence size: 1
+Input: '?g???v?' 
+	 Sequence size: 3
+Input: '??v?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '???o?' 
+	 Sequence size: 1
+Input: '????v' 
+	 Sequence size: 1
+Input: 'yg?????' 
+	 Sequence size: 2
+Input: '??r' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?rg?y' 
+	 Sequence size: 4
+Input: 'r?' 
+	 Sequence size: 1
+Input: '?v' 
+	 Sequence size: 1
+Input: '???????' 
+	 Sequence size: 1
+Input: 'gg???' 
+	 Sequence size: 1
+Input: '?g????' 
+	 Sequence size: 1
+Input: 'go???g?' 
+	 Sequence size: 3
+Input: '???r???' 
+	 Sequence size: 1
+Input: 'g??bg' 
+	 Sequence size: 2
+Input: '??r' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: 'v?b' 
+	 Sequence size: 3
+Input: 'b?' 
+	 Sequence size: 1
+Input: 'yb?' 
+	 Sequence size: 2
+Input: 'v' 
+	 Sequence size: 1
+Input: 'o' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '??r?' 
+	 Sequence size: 1
+Input: 'y' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '????r??' 
+	 Sequence size: 1
+Input: 'b????' 
+	 Sequence size: 1
+Input: '??ob???' 
+	 Sequence size: 2
+Input: 'b?b?o?b' 
+	 Sequence size: 3
+Input: '???' 
+	 Sequence size: 1
+Input: 'gb?r??' 
+	 Sequence size: 4
+Input: '?y?y' 
+	 Sequence size: 1
+Input: '???g' 
+	 Sequence size: 1
+Input: 'v?g?o' 
+	 Sequence size: 3
+Input: 'yo' 
+	 Sequence size: 2
+Input: 'gbv' 
+	 Sequence size: 3
+Input: '?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?v?' 
+	 Sequence size: 1
+Input: '??r??' 
+	 Sequence size: 1
+Input: 'vv??b' 
+	 Sequence size: 5
+Input: '?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'gg???' 
+	 Sequence size: 1
+Input: '?oy' 
+	 Sequence size: 2
+Input: '??y' 
+	 Sequence size: 1
+Input: '????o?' 
+	 Sequence size: 1
+Input: 'b???' 
+	 Sequence size: 1
+Input: '???b?' 
+	 Sequence size: 1
+Input: 'b' 
+	 Sequence size: 1
+Input: 'b?' 
+	 Sequence size: 1
+Input: 'y??rv' 
+	 Sequence size: 5
+Input: '??g?y??' 
+	 Sequence size: 3
+Input: '?v' 
+	 Sequence size: 1
+Input: 'y??b' 
+	 Sequence size: 2
+Input: 'r?' 
+	 Sequence size: 1
+Input: '?b?yv??' 
+	 Sequence size: 4
+Input: '????b?v' 
+	 Sequence size: 3
+Input: '??b' 
+	 Sequence size: 1
+Input: '???????' 
+	 Sequence size: 1
+Input: 'ryy?' 
+	 Sequence size: 3
+Input: '?y?????' 
+	 Sequence size: 1
+Input: 'r' 
+	 Sequence size: 1
+Input: '?v??oo' 
+	 Sequence size: 5
+Input: '??' 
+	 Sequence size: 1
+Input: '?byvr' 
+	 Sequence size: 4
+Input: '???' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?gv??' 
+	 Sequence size: 2
+Input: 'g?o???' 
+	 Sequence size: 3
+Input: '?' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '????y?v' 
+	 Sequence size: 3
+Input: '??bgg' 
+	 Sequence size: 3
+Input: '??' 
+	 Sequence size: 1
+Input: '?v???' 
+	 Sequence size: 1
+Input: 'or' 
+	 Sequence size: 2
+Input: '???' 
+	 Sequence size: 1
+Input: '????g?r' 
+	 Sequence size: 3
+Input: '????v' 
+	 Sequence size: 1
+Input: 'r??b' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?rbo?' 
+	 Sequence size: 3
+Input: '?o?vy??' 
+	 Sequence size: 4
+Input: '??b????' 
+	 Sequence size: 1
+Input: '??r?y' 
+	 Sequence size: 3
+Input: '?rb???' 
+	 Sequence size: 2
+Input: '???y??' 
+	 Sequence size: 1
+Input: '??y?' 
+	 Sequence size: 1
+Input: 'rgv?b' 
+	 Sequence size: 5
+Input: '???' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: 'b?' 
+	 Sequence size: 1
+Input: '???????' 
+	 Sequence size: 1
+Input: 'r' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: 'gv' 
+	 Sequence size: 2
+Input: '?ooovg?' 
+	 Sequence size: 5
+Input: '?y?ro' 
+	 Sequence size: 4
+Input: '?b' 
+	 Sequence size: 1
+Input: 'b?o' 
+	 Sequence size: 3
+Input: '??vo??b' 
+	 Sequence size: 5
+Input: '?r?' 
+	 Sequence size: 1
+Input: 'gg?' 
+	 Sequence size: 1
+Input: '?v???v' 
+	 Sequence size: 1
+Input: 'yo' 
+	 Sequence size: 2
+Input: '?v' 
+	 Sequence size: 1
+Input: '?y??b??' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: '???b' 
+	 Sequence size: 1
+Input: 'g' 
+	 Sequence size: 1
+Input: '?r?' 
+	 Sequence size: 1
+Input: 'v' 
+	 Sequence size: 1
+Input: '?r?' 
+	 Sequence size: 1
+Input: '??o?vy' 
+	 Sequence size: 4
+Input: 'g?' 
+	 Sequence size: 1
+Input: 'r?????' 
+	 Sequence size: 1
+Input: 'b?' 
+	 Sequence size: 1
+Input: '?gb' 
+	 Sequence size: 2
+Input: '??yo???' 
+	 Sequence size: 2
+Input: '?g' 
+	 Sequence size: 1
+Input: '?b?' 
+	 Sequence size: 1
+Input: 'vv???' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '???v' 
+	 Sequence size: 1
+Input: '??vo' 
+	 Sequence size: 2
+Input: '??gv?' 
+	 Sequence size: 2
+Input: 'gv??' 
+	 Sequence size: 2
+Input: 'v??????' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'og?o' 
+	 Sequence size: 3
+Input: '?g???ob' 
+	 Sequence size: 3
+Input: 'y??br??' 
+	 Sequence size: 5
+Input: '??' 
+	 Sequence size: 1
+Input: '???g?' 
+	 Sequence size: 1
+Input: 'ry??' 
+	 Sequence size: 2
+Input: 'r????' 
+	 Sequence size: 1
+Input: 'roy??v' 
+	 Sequence size: 6
+Input: '?gyv???' 
+	 Sequence size: 3
+Input: '??' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: 'y?y?b' 
+	 Sequence size: 3
+Input: '?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'gyro?' 
+	 Sequence size: 4
+Input: '?' 
+	 Sequence size: 1
+Input: 'yro?g' 
+	 Sequence size: 5
+Input: '?b?' 
+	 Sequence size: 1
+Input: 'v???' 
+	 Sequence size: 1
+Input: '?yvb?' 
+	 Sequence size: 3
+Input: '?vyg?' 
+	 Sequence size: 3
+Input: '?y??ov?' 
+	 Sequence size: 5
+Input: '??b?' 
+	 Sequence size: 1
+Input: '??ro' 
+	 Sequence size: 2
+Input: '?oygg' 
+	 Sequence size: 4
+Input: '?r' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '??voboy' 
+	 Sequence size: 5
+Input: '??yr???' 
+	 Sequence size: 2
+Input: '?v?g' 
+	 Sequence size: 3
+Input: '???g?b?' 
+	 Sequence size: 3
+Input: '??yv?' 
+	 Sequence size: 2
+Input: '???' 
+	 Sequence size: 1
+Input: '?g?v' 
+	 Sequence size: 3
+Input: '????gy' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: 'vb' 
+	 Sequence size: 2
+Input: '??r' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '???b' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: 'y?????' 
+	 Sequence size: 1
+Input: '??r' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?royb??' 
+	 Sequence size: 4
+Input: '?oo??' 
+	 Sequence size: 1
+Input: '?oy?' 
+	 Sequence size: 2
+Input: 'g' 
+	 Sequence size: 1
+Input: 'yv' 
+	 Sequence size: 2
+Input: '??' 
+	 Sequence size: 1
+Input: '??????' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '??????' 
+	 Sequence size: 1
+Input: 'rb?g??' 
+	 Sequence size: 4
+Input: 'v?y??' 
+	 Sequence size: 3
+Input: 'go' 
+	 Sequence size: 2
+Input: '?ry' 
+	 Sequence size: 2
+Input: '?ygo?' 
+	 Sequence size: 3
+Input: '???' 
+	 Sequence size: 1
+Input: 'y?' 
+	 Sequence size: 1
+Input: '?g??r' 
+	 Sequence size: 2
+Input: 'g' 
+	 Sequence size: 1
+Input: '???v??' 
+	 Sequence size: 1
+Input: '?b?bvb' 
+	 Sequence size: 2
+Input: '????' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '??b' 
+	 Sequence size: 1
+Input: '?r?' 
+	 Sequence size: 1
+Input: 'borogv' 
+	 Sequence size: 6
+Input: '?' 
+	 Sequence size: 1
+Input: '?y???' 
+	 Sequence size: 1
+Input: '???o' 
+	 Sequence size: 1
+Input: 'o' 
+	 Sequence size: 1
+Input: 'y???o?' 
+	 Sequence size: 3
+Input: '?' 
+	 Sequence size: 1
+Input: 'g' 
+	 Sequence size: 1
+Input: '?yo????' 
+	 Sequence size: 2
+Input: 'g??????' 
+	 Sequence size: 1
+Input: 'b?' 
+	 Sequence size: 1
+Input: '????y' 
+	 Sequence size: 1
+Input: '??b?' 
+	 Sequence size: 1
+Input: 'y?r?' 
+	 Sequence size: 3
+Input: '?yb?' 
+	 Sequence size: 2
+Input: '?b????v' 
+	 Sequence size: 2
+Input: '???o???' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '???v?' 
+	 Sequence size: 1
+Input: 'o?r' 
+	 Sequence size: 3
+Input: '?g??y?' 
+	 Sequence size: 2
+Input: '?y' 
+	 Sequence size: 1
+Input: '?y???' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '???v?' 
+	 Sequence size: 1
+Input: '??y???' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: 'rv?o?' 
+	 Sequence size: 4
+Input: '??' 
+	 Sequence size: 1
+Input: '?g?r??y' 
+	 Sequence size: 4
+Input: 'og???' 
+	 Sequence size: 2
+Input: 'go' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: '???yrr?' 
+	 Sequence size: 3
+Input: 'o?b?' 
+	 Sequence size: 3
+Input: '?g???b?' 
+	 Sequence size: 3
+Input: '??r' 
+	 Sequence size: 1
+Input: 'y?vrro?' 
+	 Sequence size: 6
+Input: 'o?' 
+	 Sequence size: 1
+Input: '??o??g?' 
+	 Sequence size: 2
+Input: 'y?????r' 
+	 Sequence size: 4
+Input: '???' 
+	 Sequence size: 1
+Input: 'yy???' 
+	 Sequence size: 1
+Input: '??r' 
+	 Sequence size: 1
+Input: 'g???y??' 
+	 Sequence size: 3
+Input: 'o????' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '??g' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'r' 
+	 Sequence size: 1
+Input: '?rv' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: 'b?' 
+	 Sequence size: 1
+Input: '?go?' 
+	 Sequence size: 2
+Input: '??' 
+	 Sequence size: 1
+Input: 'b' 
+	 Sequence size: 1
+Input: 'g' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?????r?' 
+	 Sequence size: 1
+Input: '?r?o' 
+	 Sequence size: 3
+Input: 'bb??' 
+	 Sequence size: 1
+Input: '?bg??' 
+	 Sequence size: 2
+Input: '?y??o??' 
+	 Sequence size: 2
+Input: '????b??' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?r???' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: 'r' 
+	 Sequence size: 1
+Input: '???o?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '???v?' 
+	 Sequence size: 1
+Input: 'b?' 
+	 Sequence size: 1
+Input: '?go??' 
+	 Sequence size: 2
+Input: 'gg?bo' 
+	 Sequence size: 5
+Input: '?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'g' 
+	 Sequence size: 1
+Input: 'y?' 
+	 Sequence size: 1
+Input: '??v??' 
+	 Sequence size: 1
+Input: 'b??' 
+	 Sequence size: 1
+Input: 'g?boo' 
+	 Sequence size: 5
+Input: '?g???v' 
+	 Sequence size: 3
+Input: '?r?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?y' 
+	 Sequence size: 1
+Input: 'v' 
+	 Sequence size: 1
+Input: '??????b' 
+	 Sequence size: 1
+Input: '???gg' 
+	 Sequence size: 1
+Input: '?o???' 
+	 Sequence size: 1
+Input: 'yo?rg?' 
+	 Sequence size: 5
+Input: '??ybv' 
+	 Sequence size: 3
+Input: 'g??????' 
+	 Sequence size: 1
+Input: '??o' 
+	 Sequence size: 1
+Input: '?ygb??' 
+	 Sequence size: 3
+Input: '??y????' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?????g?' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '?o??' 
+	 Sequence size: 1
+Input: 'o???ob' 
+	 Sequence size: 2
+Input: 'b' 
+	 Sequence size: 1
+Input: '??????y' 
+	 Sequence size: 1
+Input: 'y??o??' 
+	 Sequence size: 2
+Input: 'o' 
+	 Sequence size: 1
+Input: 'v??' 
+	 Sequence size: 1
+Input: '??v????' 
+	 Sequence size: 1
+Input: '?y?y?b' 
+	 Sequence size: 3
+Input: 'v?????o' 
+	 Sequence size: 4
+Input: '?' 
+	 Sequence size: 1
+Input: 'o???' 
+	 Sequence size: 1
+Input: '?????o?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '??oog?' 
+	 Sequence size: 3
+Input: 'y???' 
+	 Sequence size: 1
+Input: '?y????' 
+	 Sequence size: 1
+Input: 'y?o' 
+	 Sequence size: 3
+Input: '??r???' 
+	 Sequence size: 1
+Input: '?g?' 
+	 Sequence size: 1
+Input: 'or??ro' 
+	 Sequence size: 3
+Input: '??y' 
+	 Sequence size: 1
+Input: '?????g?' 
+	 Sequence size: 1
+Input: '???v?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'orr' 
+	 Sequence size: 3
+Input: '?r' 
+	 Sequence size: 1
+Input: 'v??r???' 
+	 Sequence size: 2
+Input: 'g' 
+	 Sequence size: 1
+Input: '?v??' 
+	 Sequence size: 1
+Input: 'vyggv' 
+	 Sequence size: 4
+Input: '?g??' 
+	 Sequence size: 1
+Input: 'r?' 
+	 Sequence size: 1
+Input: '?v??r' 
+	 Sequence size: 2
+Input: 'y?v' 
+	 Sequence size: 3
+Input: 'bggr?' 
+	 Sequence size: 4
+Input: '?r' 
+	 Sequence size: 1
+Input: '???bb?' 
+	 Sequence size: 1
+Input: 'g' 
+	 Sequence size: 1
+Input: '?y?rg?' 
+	 Sequence size: 4
+Input: '?' 
+	 Sequence size: 1
+Input: '?gy??' 
+	 Sequence size: 2
+Input: '??' 
+	 Sequence size: 1
+Input: '?g?' 
+	 Sequence size: 1
+Input: 'r' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '?b' 
+	 Sequence size: 1
+Input: '??r?' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: 'b?' 
+	 Sequence size: 1
+Input: '?g???v' 
+	 Sequence size: 3
+Input: '??' 
+	 Sequence size: 1
+Input: '??v' 
+	 Sequence size: 1
+Input: 'y' 
+	 Sequence size: 1
+Input: '??rg?' 
+	 Sequence size: 2
+Input: '??' 
+	 Sequence size: 1
+Input: '???r??' 
+	 Sequence size: 1
+Input: 'b??v?' 
+	 Sequence size: 2
+Input: '??v?br' 
+	 Sequence size: 4
+Input: '??o?y' 
+	 Sequence size: 3
+Input: 'b????v?' 
+	 Sequence size: 2
+Input: '?b' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '????b' 
+	 Sequence size: 1
+Input: 'o?o?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '???b' 
+	 Sequence size: 1
+Input: 'r?????o' 
+	 Sequence size: 4
+Input: '?rv' 
+	 Sequence size: 2
+Input: '?o?y?' 
+	 Sequence size: 3
+Input: '?' 
+	 Sequence size: 1
+Input: 'yg????v' 
+	 Sequence size: 4
+Input: 'b??yov' 
+	 Sequence size: 6
+Input: '?' 
+	 Sequence size: 1
+Input: '????r' 
+	 Sequence size: 1
+Input: '?yv' 
+	 Sequence size: 2
+Input: '??r?' 
+	 Sequence size: 1
+Input: '?y' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: 'ry' 
+	 Sequence size: 2
+Input: '?y??o?' 
+	 Sequence size: 2
+Input: '???????' 
+	 Sequence size: 1
+Input: '????o??' 
+	 Sequence size: 1
+Input: 'o?o?r' 
+	 Sequence size: 3
+Input: '?vv?' 
+	 Sequence size: 1
+Input: '???r??v' 
+	 Sequence size: 2
+Input: 'vy??bo' 
+	 Sequence size: 6
+Input: 'y??g' 
+	 Sequence size: 2
+Input: '?????go' 
+	 Sequence size: 2
+Input: 'y?' 
+	 Sequence size: 1
+Input: '??y' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '??yor' 
+	 Sequence size: 3
+Input: 'rr???' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: 'yor???' 
+	 Sequence size: 3
+Input: 'v???v' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: 'y??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'v?b?' 
+	 Sequence size: 3
+Input: '?g?rr' 
+	 Sequence size: 4
+Input: 'o' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '?r?y?' 
+	 Sequence size: 3
+Input: '?y?y' 
+	 Sequence size: 1
+Input: '?r??' 
+	 Sequence size: 1
+Input: '????b?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'bb???' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '??????o' 
+	 Sequence size: 1
+Input: 'r?gg' 
+	 Sequence size: 4
+Input: 'b?yo' 
+	 Sequence size: 4
+Input: '??????' 
+	 Sequence size: 1
+Input: '?r' 
+	 Sequence size: 1
+Input: 'rgv?go?' 
+	 Sequence size: 6
+Input: '????v' 
+	 Sequence size: 1
+Input: '?b???' 
+	 Sequence size: 1
+Input: 'og??' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: 'y??' 
+	 Sequence size: 1
+Input: '?oyr?' 
+	 Sequence size: 3
+Input: 'vv' 
+	 Sequence size: 1
+Input: 'g' 
+	 Sequence size: 1
+Input: '?v?' 
+	 Sequence size: 1
+Input: 'o???b??' 
+	 Sequence size: 3
+Input: '???' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '??????g' 
+	 Sequence size: 1
+Input: 'g??y' 
+	 Sequence size: 2
+Input: '???r' 
+	 Sequence size: 1
+Input: '??y????' 
+	 Sequence size: 1
+Input: '??v???r' 
+	 Sequence size: 3
+Input: 'b' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?g' 
+	 Sequence size: 1
+Input: 'r?y?' 
+	 Sequence size: 3
+Input: '????' 
+	 Sequence size: 1
+Input: 'y' 
+	 Sequence size: 1
+Input: 'v??o' 
+	 Sequence size: 2
+Input: 'r' 
+	 Sequence size: 1
+Input: '??b???' 
+	 Sequence size: 1
+Input: 'ryo??' 
+	 Sequence size: 3
+Input: '?r??o?' 
+	 Sequence size: 2
+Input: 'vb?rg' 
+	 Sequence size: 5
+Input: '?y?' 
+	 Sequence size: 1
+Input: '?o?' 
+	 Sequence size: 1
+Input: '?yg???b' 
+	 Sequence size: 3
+Input: '?' 
+	 Sequence size: 1
+Input: '?boy?v?' 
+	 Sequence size: 5
+Input: 'y????v?' 
+	 Sequence size: 2
+Input: '???????' 
+	 Sequence size: 1
+Input: '?b' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '????gr' 
+	 Sequence size: 2
+Input: '???????' 
+	 Sequence size: 1
+Input: '??o' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: 'o?vy???' 
+	 Sequence size: 4
+Input: '????o??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'r' 
+	 Sequence size: 1
+Input: '???b' 
+	 Sequence size: 1
+Input: 'v' 
+	 Sequence size: 1
+Input: 'rv??y' 
+	 Sequence size: 5
+Input: '?' 
+	 Sequence size: 1
+Input: 'r' 
+	 Sequence size: 1
+Input: '????g?' 
+	 Sequence size: 1
+Input: '?vb' 
+	 Sequence size: 2
+Input: 'vb?r?' 
+	 Sequence size: 4
+Input: '??' 
+	 Sequence size: 1
+Input: 'v?byb?g' 
+	 Sequence size: 5
+Input: 'vvv?r' 
+	 Sequence size: 5
+Input: 'rry?' 
+	 Sequence size: 3
+Input: 'b?v??' 
+	 Sequence size: 3
+Input: '?' 
+	 Sequence size: 1
+Input: '?g??' 
+	 Sequence size: 1
+Input: '??r?y' 
+	 Sequence size: 3
+Input: 'b?' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?o??v' 
+	 Sequence size: 2
+Input: 'g?' 
+	 Sequence size: 1
+Input: '?????v?' 
+	 Sequence size: 1
+Input: 'o??v??' 
+	 Sequence size: 2
+Input: 'o????b' 
+	 Sequence size: 2
+Input: 'ob??' 
+	 Sequence size: 2
+Input: 'og???v?' 
+	 Sequence size: 3
+Input: 'oy???' 
+	 Sequence size: 2
+Input: '?o??y??' 
+	 Sequence size: 2
+Input: '?r?' 
+	 Sequence size: 1
+Input: '?v?bb' 
+	 Sequence size: 4
+Input: '?r' 
+	 Sequence size: 1
+Input: '?r???' 
+	 Sequence size: 1
+Input: 'g?o' 
+	 Sequence size: 3
+Input: '???r' 
+	 Sequence size: 1
+Input: '???v?' 
+	 Sequence size: 1
+Input: 'y??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'r' 
+	 Sequence size: 1
+Input: '?vo??' 
+	 Sequence size: 2
+Input: '???' 
+	 Sequence size: 1
+Input: 'gvr?g' 
+	 Sequence size: 4
+Input: '??o?o?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'byo' 
+	 Sequence size: 3
+Input: '??v?' 
+	 Sequence size: 1
+Input: '???????' 
+	 Sequence size: 1
+Input: '?b?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '??b?y?' 
+	 Sequence size: 3
+Input: 'roy?' 
+	 Sequence size: 3
+Input: '???gy' 
+	 Sequence size: 2
+Input: '?og?v??' 
+	 Sequence size: 4
+Input: 'r?' 
+	 Sequence size: 1
+Input: '???y?' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: 'g?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '????r??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?g????' 
+	 Sequence size: 1
+Input: '?bv????' 
+	 Sequence size: 2
+Input: 'b' 
+	 Sequence size: 1
+Input: 'v??' 
+	 Sequence size: 1
+Input: 'ogbo??' 
+	 Sequence size: 3
+Input: '????' 
+	 Sequence size: 1
+Input: 'yo????' 
+	 Sequence size: 2
+Input: '??obb??' 
+	 Sequence size: 3
+Input: '?' 
+	 Sequence size: 1
+Input: '???v' 
+	 Sequence size: 1
+Input: 'y?????' 
+	 Sequence size: 1
+Input: '???b' 
+	 Sequence size: 1
+Input: '?y?ob' 
+	 Sequence size: 4
+Input: '??o??o' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'g??????' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'y' 
+	 Sequence size: 1
+Input: 'b?v??' 
+	 Sequence size: 3
+Input: '????v??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?v' 
+	 Sequence size: 1
+Input: 'y?rv?g' 
+	 Sequence size: 4
+Input: '?' 
+	 Sequence size: 1
+Input: 'y' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '??bb' 
+	 Sequence size: 1
+Input: 'r' 
+	 Sequence size: 1
+Input: '??r' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '??y????' 
+	 Sequence size: 1
+Input: '?g????' 
+	 Sequence size: 1
+Input: 'b?o???' 
+	 Sequence size: 3
+Input: '?vyy??' 
+	 Sequence size: 3
+Input: '?yy?o' 
+	 Sequence size: 4
+Input: '?' 
+	 Sequence size: 1
+Input: '???????' 
+	 Sequence size: 1
+Input: 'ob????' 
+	 Sequence size: 2
+Input: 'r???' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?r' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: '??yyrbg' 
+	 Sequence size: 5
+Input: '????r' 
+	 Sequence size: 1
+Input: '?r' 
+	 Sequence size: 1
+Input: 'bo' 
+	 Sequence size: 2
+Input: '??g?v??' 
+	 Sequence size: 3
+Input: 'g??y??' 
+	 Sequence size: 2
+Input: 'y?' 
+	 Sequence size: 1
+Input: '?o?????' 
+	 Sequence size: 1
+Input: 'og??' 
+	 Sequence size: 2
+Input: '?????' 
+	 Sequence size: 1
+Input: 'v' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '???b' 
+	 Sequence size: 1
+Input: '??v???' 
+	 Sequence size: 1
+Input: '??o' 
+	 Sequence size: 1
+Input: '??????' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?vy' 
+	 Sequence size: 2
+Input: 'b' 
+	 Sequence size: 1
+Input: '??r' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '???r??' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'r?v??' 
+	 Sequence size: 3
+Input: '?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'gr???go' 
+	 Sequence size: 7
+Input: '??o?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'y?' 
+	 Sequence size: 1
+Input: 'vb' 
+	 Sequence size: 2
+Input: 'ogry??' 
+	 Sequence size: 4
+Input: '??g?g' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?vvrg??' 
+	 Sequence size: 4
+Input: '???' 
+	 Sequence size: 1
+Input: '?b??' 
+	 Sequence size: 1
+Input: '?v???' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '???????' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'y??v?o' 
+	 Sequence size: 4
+Input: '?y????' 
+	 Sequence size: 1
+Input: '?g????' 
+	 Sequence size: 1
+Input: '?v' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'g??????' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'v??o?' 
+	 Sequence size: 2
+Input: 'oy' 
+	 Sequence size: 2
+Input: 'o??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'b??r?' 
+	 Sequence size: 2
+Input: '??ro?gr' 
+	 Sequence size: 4
+Input: '???' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'b??rg' 
+	 Sequence size: 5
+Input: '?g?????' 
+	 Sequence size: 1
+Input: 'g?g' 
+	 Sequence size: 1
+Input: '??????' 
+	 Sequence size: 1
+Input: '?r?' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?????y' 
+	 Sequence size: 1
+Input: 'ry????' 
+	 Sequence size: 2
+Input: 'r??br' 
+	 Sequence size: 2
+Input: 'o' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?gy' 
+	 Sequence size: 2
+Input: '?g?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'r' 
+	 Sequence size: 1
+Input: 'o??' 
+	 Sequence size: 1
+Input: '??o???r' 
+	 Sequence size: 3
+Input: '?oog?bv' 
+	 Sequence size: 6
+Input: '???g?bo' 
+	 Sequence size: 4
+Input: 'o??' 
+	 Sequence size: 1
+Input: 'o??' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: 'g' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: 'g' 
+	 Sequence size: 1
+Input: '?r' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'bb?r??v' 
+	 Sequence size: 4
+Input: '???y?g?' 
+	 Sequence size: 3
+Input: '???' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '??oo' 
+	 Sequence size: 1
+Input: '?ggo?' 
+	 Sequence size: 3
+Input: '?r????' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: 'g?r????' 
+	 Sequence size: 3
+Input: '??' 
+	 Sequence size: 1
+Input: '???v?o' 
+	 Sequence size: 3
+Input: 'y???' 
+	 Sequence size: 1
+Input: '?r?' 
+	 Sequence size: 1
+Input: '???y' 
+	 Sequence size: 1
+Input: '?y?y' 
+	 Sequence size: 1
+Input: '??b????' 
+	 Sequence size: 1
+Input: 'gb' 
+	 Sequence size: 2
+Input: '??v????' 
+	 Sequence size: 1
+Input: 'b' 
+	 Sequence size: 1
+Input: '??b' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '???r' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?r' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?g?' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '???y?' 
+	 Sequence size: 1
+Input: 'r??g?b?' 
+	 Sequence size: 4
+Input: 'y??????' 
+	 Sequence size: 1
+Input: 'oo???' 
+	 Sequence size: 1
+Input: 'b?' 
+	 Sequence size: 1
+Input: 'g' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '??o' 
+	 Sequence size: 1
+Input: 'rv?????' 
+	 Sequence size: 2
+Input: '?o??' 
+	 Sequence size: 1
+Input: 'v?????' 
+	 Sequence size: 1
+Input: 'b' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'o?' 
+	 Sequence size: 1
+Input: '?vyb??' 
+	 Sequence size: 3
+Input: 'r?b?' 
+	 Sequence size: 3
+Input: '?b?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'bg' 
+	 Sequence size: 2
+Input: 'o??' 
+	 Sequence size: 1
+Input: 'bgg??r?' 
+	 Sequence size: 6
+Input: '?????y' 
+	 Sequence size: 1
+Input: 'o?y' 
+	 Sequence size: 3
+Input: '?' 
+	 Sequence size: 1
+Input: 'y' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'v?????' 
+	 Sequence size: 1
+Input: 'rov??' 
+	 Sequence size: 3
+Input: '??' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '?g?' 
+	 Sequence size: 1
+Input: 'o?' 
+	 Sequence size: 1
+Input: '?g??y' 
+	 Sequence size: 2
+Input: '?r???y?' 
+	 Sequence size: 3
+Input: '?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'y?vr???' 
+	 Sequence size: 4
+Input: '?' 
+	 Sequence size: 1
+Input: 'vr??' 
+	 Sequence size: 2
+Input: 'v?by??' 
+	 Sequence size: 4
+Input: 'r?grg' 
+	 Sequence size: 3
+Input: '?yv???' 
+	 Sequence size: 2
+Input: '?v' 
+	 Sequence size: 1
+Input: '?b' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '??yr?' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: '?y???y' 
+	 Sequence size: 1
+Input: '??b?' 
+	 Sequence size: 1
+Input: '?g??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?????vv' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'rg???' 
+	 Sequence size: 2
+Input: '??yo?g?' 
+	 Sequence size: 4
+Input: '???o??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '??b?r' 
+	 Sequence size: 3
+Input: '??' 
+	 Sequence size: 1
+Input: 'g???go' 
+	 Sequence size: 2
+Input: '??' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?b??b' 
+	 Sequence size: 1
+Input: 'yb?o?o' 
+	 Sequence size: 6
+Input: '????o' 
+	 Sequence size: 1
+Input: 'bg' 
+	 Sequence size: 2
+Input: '???og' 
+	 Sequence size: 2
+Input: '?o?' 
+	 Sequence size: 1
+Input: '????y' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?gv?v' 
+	 Sequence size: 2
+Input: '?r' 
+	 Sequence size: 1
+Input: 'b??????' 
+	 Sequence size: 1
+Input: 'rrg' 
+	 Sequence size: 3
+Input: '?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'v???r?' 
+	 Sequence size: 3
+Input: 'r?' 
+	 Sequence size: 1
+Input: '?oby' 
+	 Sequence size: 3
+Input: '???y' 
+	 Sequence size: 1
+Input: '??go' 
+	 Sequence size: 2
+Input: '???' 
+	 Sequence size: 1
+Input: '????b' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '???b?o' 
+	 Sequence size: 3
+Input: '??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'v' 
+	 Sequence size: 1
+Input: 'b??' 
+	 Sequence size: 1
+Input: 'yr??' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: 'y?r???' 
+	 Sequence size: 3
+Input: '?o??v?' 
+	 Sequence size: 2
+Input: 'v?g' 
+	 Sequence size: 3
+Input: 'y??????' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '???r?r?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '??????o' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: 'v?????' 
+	 Sequence size: 1
+Input: '?y?ry??' 
+	 Sequence size: 3
+Input: 'br?b???' 
+	 Sequence size: 3
+Input: '???vrrg' 
+	 Sequence size: 4
+Input: '??' 
+	 Sequence size: 1
+Input: 'y??' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '?og' 
+	 Sequence size: 2
+Input: '?????' 
+	 Sequence size: 1
+Input: '?obv' 
+	 Sequence size: 3
+Input: '????' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '??y' 
+	 Sequence size: 1
+Input: '??yr?' 
+	 Sequence size: 2
+Input: '??' 
+	 Sequence size: 1
+Input: 'v?o' 
+	 Sequence size: 3
+Input: '?' 
+	 Sequence size: 1
+Input: 'g' 
+	 Sequence size: 1
+Input: 'vb???b' 
+	 Sequence size: 2
+Input: '?o??v' 
+	 Sequence size: 2
+Input: 'o?????b' 
+	 Sequence size: 4
+Input: '?br????' 
+	 Sequence size: 2
+Input: 'g??b?' 
+	 Sequence size: 2
+Input: 'b' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'vv?r???' 
+	 Sequence size: 4
+Input: 'go' 
+	 Sequence size: 2
+Input: '?v' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '??????' 
+	 Sequence size: 1
+Input: 'r?' 
+	 Sequence size: 1
+Input: '?b???' 
+	 Sequence size: 1
+Input: '??y?' 
+	 Sequence size: 1
+Input: 'r???' 
+	 Sequence size: 1
+Input: 'ggyg??' 
+	 Sequence size: 3
+Input: 'v???r??' 
+	 Sequence size: 3
+Input: '?r???yv' 
+	 Sequence size: 3
+Input: '??' 
+	 Sequence size: 1
+Input: 'or??' 
+	 Sequence size: 2
+Input: '?b?ob' 
+	 Sequence size: 3
+Input: 'o??g?' 
+	 Sequence size: 2
+Input: '???y??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?v?' 
+	 Sequence size: 1
+Input: '??rvg?' 
+	 Sequence size: 3
+Input: '????r??' 
+	 Sequence size: 1
+Input: '?yv??' 
+	 Sequence size: 2
+Input: '??v?b??' 
+	 Sequence size: 3
+Input: '?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?o??' 
+	 Sequence size: 1
+Input: '?g???b?' 
+	 Sequence size: 3
+Input: 'y?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '??oy?' 
+	 Sequence size: 2
+Input: '?r' 
+	 Sequence size: 1
+Input: '???v?' 
+	 Sequence size: 1
+Input: '??o?gb' 
+	 Sequence size: 4
+Input: '??g?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'r???g?' 
+	 Sequence size: 3
+Input: '?rv???' 
+	 Sequence size: 2
+Input: '??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'bo' 
+	 Sequence size: 2
+Input: 'o??b' 
+	 Sequence size: 2
+Input: '?g' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '????v?' 
+	 Sequence size: 1
+Input: '?yyv?' 
+	 Sequence size: 3
+Input: 'g?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '???obr?' 
+	 Sequence size: 3
+Input: '???' 
+	 Sequence size: 1
+Input: '??b??' 
+	 Sequence size: 1
+Input: 'v?r??' 
+	 Sequence size: 3
+Input: 'v?' 
+	 Sequence size: 1
+Input: '???y??' 
+	 Sequence size: 1
+Input: 'v??v?r' 
+	 Sequence size: 3
+Input: 'r' 
+	 Sequence size: 1
+Input: '?g' 
+	 Sequence size: 1
+Input: '?g????o' 
+	 Sequence size: 2
+Input: 'vg' 
+	 Sequence size: 2
+Input: 'by' 
+	 Sequence size: 2
+Input: 'o?oy???' 
+	 Sequence size: 2
+Input: '??g??' 
+	 Sequence size: 1
+Input: '?gv?' 
+	 Sequence size: 2
+Input: 'o?v?' 
+	 Sequence size: 3
+Input: '?v' 
+	 Sequence size: 1
+Input: '??o?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'o' 
+	 Sequence size: 1
+Input: '?v?r??' 
+	 Sequence size: 3
+Input: 'b?yb' 
+	 Sequence size: 3
+Input: '??oo??' 
+	 Sequence size: 1
+Input: 'og' 
+	 Sequence size: 2
+Input: 'v' 
+	 Sequence size: 1
+Input: 'v?y???' 
+	 Sequence size: 3
+Input: '??o??' 
+	 Sequence size: 1
+Input: '????g' 
+	 Sequence size: 1
+Input: '?v?b' 
+	 Sequence size: 3
+Input: '?or' 
+	 Sequence size: 2
+Input: '??vy?' 
+	 Sequence size: 2
+Input: '?b?b?g?' 
+	 Sequence size: 3
+Input: '??y' 
+	 Sequence size: 1
+Input: '??y?' 
+	 Sequence size: 1
+Input: '?r?b' 
+	 Sequence size: 3
+Input: 'g' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '??ogg' 
+	 Sequence size: 3
+Input: 'g?r??' 
+	 Sequence size: 3
+Input: '?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '??bvo??' 
+	 Sequence size: 3
+Input: '?gv' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: 'gryb' 
+	 Sequence size: 4
+Input: 'b' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '???v?' 
+	 Sequence size: 1
+Input: 'r??' 
+	 Sequence size: 1
+Input: '???????' 
+	 Sequence size: 1
+Input: 'v??' 
+	 Sequence size: 1
+Input: 'g?ygro?' 
+	 Sequence size: 6
+Input: '???rg' 
+	 Sequence size: 2
+Input: 'vb???' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: 'b??v?o?' 
+	 Sequence size: 4
+Input: 'b??' 
+	 Sequence size: 1
+Input: 'oo' 
+	 Sequence size: 1
+Input: 'y????' 
+	 Sequence size: 1
+Input: 'o?r????' 
+	 Sequence size: 3
+Input: 'b????' 
+	 Sequence size: 1
+Input: '???????' 
+	 Sequence size: 1
+Input: '?v' 
+	 Sequence size: 1
+Input: '?b?b' 
+	 Sequence size: 1
+Input: '??ov?g' 
+	 Sequence size: 4
+Input: '??' 
+	 Sequence size: 1
+Input: 'vbrr??' 
+	 Sequence size: 4
+Input: '?y?????' 
+	 Sequence size: 1
+Input: 'ob' 
+	 Sequence size: 2
+Input: '?g??b' 
+	 Sequence size: 2
+Input: 'yr?' 
+	 Sequence size: 2
+Input: 'y?' 
+	 Sequence size: 1
+Input: 'o?ry??' 
+	 Sequence size: 4
+Input: '??g?' 
+	 Sequence size: 1
+Input: 'obv' 
+	 Sequence size: 3
+Input: 'y?' 
+	 Sequence size: 1
+Input: '?or?' 
+	 Sequence size: 2
+Input: '?ggg???' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'y?r??' 
+	 Sequence size: 3
+Input: 'o?' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '?yb' 
+	 Sequence size: 2
+Input: '?v????y' 
+	 Sequence size: 2
+Input: '???' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'r' 
+	 Sequence size: 1
+Input: '??????' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '??y' 
+	 Sequence size: 1
+Input: 'gg' 
+	 Sequence size: 1
+Input: 'y??' 
+	 Sequence size: 1
+Input: 'go??v' 
+	 Sequence size: 5
+Input: '??' 
+	 Sequence size: 1
+Input: '??b?o?' 
+	 Sequence size: 3
+Input: '???' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'g' 
+	 Sequence size: 1
+Input: 'bb?go??' 
+	 Sequence size: 5
+Input: 'y?b??' 
+	 Sequence size: 3
+Input: '?v??' 
+	 Sequence size: 1
+Input: '??????' 
+	 Sequence size: 1
+Input: 'v?oyy?' 
+	 Sequence size: 5
+Input: '???r?' 
+	 Sequence size: 1
+Input: '??????' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '??y??' 
+	 Sequence size: 1
+Input: '??????' 
+	 Sequence size: 1
+Input: '??r?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?g???' 
+	 Sequence size: 1
+Input: '?y' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '??ov' 
+	 Sequence size: 2
+Input: '????v?' 
+	 Sequence size: 1
+Input: '???g?o' 
+	 Sequence size: 3
+Input: '?' 
+	 Sequence size: 1
+Input: 'g??' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: 'y?????' 
+	 Sequence size: 1
+Input: '????y?r' 
+	 Sequence size: 3
+Input: '???y' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '????v' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?v?' 
+	 Sequence size: 1
+Input: 'yo??r?' 
+	 Sequence size: 5
+Input: '??o?v' 
+	 Sequence size: 3
+Input: '?og?y??' 
+	 Sequence size: 4
+Input: '??gyg?' 
+	 Sequence size: 2
+Input: '?ygv???' 
+	 Sequence size: 3
+Input: '???ygv' 
+	 Sequence size: 3
+Input: '?' 
+	 Sequence size: 1
+Input: 'vy???y?' 
+	 Sequence size: 2
+Input: 'g' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: 'yb?y' 
+	 Sequence size: 3
+Input: '?g????y' 
+	 Sequence size: 2
+Input: '?gy???' 
+	 Sequence size: 2
+Input: '?v?y??' 
+	 Sequence size: 3
+Input: '?yo??' 
+	 Sequence size: 2
+Input: '?????o' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '???g?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '???r??' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '?o?' 
+	 Sequence size: 1
+Input: 'o???' 
+	 Sequence size: 1
+Input: 'g?r????' 
+	 Sequence size: 3
+Input: '?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: 'or' 
+	 Sequence size: 2
+Input: '??ryg?' 
+	 Sequence size: 3
+Input: '?y??b' 
+	 Sequence size: 2
+Input: '????o' 
+	 Sequence size: 1
+Input: 'y????' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'y?????' 
+	 Sequence size: 1
+Input: 'b?v????' 
+	 Sequence size: 3
+Input: 'g??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '???????' 
+	 Sequence size: 1
+Input: '?rv?b?v' 
+	 Sequence size: 4
+Input: 'v?' 
+	 Sequence size: 1
+Input: '??y?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'ory' 
+	 Sequence size: 3
+Input: '?o??g' 
+	 Sequence size: 2
+Input: 'o' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?r' 
+	 Sequence size: 1
+Input: 'bo????' 
+	 Sequence size: 2
+Input: '?y?r?r?' 
+	 Sequence size: 3
+Input: 'ro' 
+	 Sequence size: 2
+Input: '?b??by' 
+	 Sequence size: 3
+Input: 'v??' 
+	 Sequence size: 1
+Input: '??v' 
+	 Sequence size: 1
+Input: 'g' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '??og?' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: '??????g' 
+	 Sequence size: 1
+Input: 'yv' 
+	 Sequence size: 2
+Input: '????' 
+	 Sequence size: 1
+Input: 'v?o??gv' 
+	 Sequence size: 6
+Input: '???' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: '?b?' 
+	 Sequence size: 1
+Input: 'v' 
+	 Sequence size: 1
+Input: 'br?' 
+	 Sequence size: 2
+Input: '???r???' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '?yo?r?r' 
+	 Sequence size: 6
+Input: '??y' 
+	 Sequence size: 1
+Input: 'v??' 
+	 Sequence size: 1
+Input: 'rg' 
+	 Sequence size: 2
+Input: 'br' 
+	 Sequence size: 2
+Input: '??ogb' 
+	 Sequence size: 3
+Input: '??' 
+	 Sequence size: 1
+Input: '?g?v??' 
+	 Sequence size: 3
+Input: '???' 
+	 Sequence size: 1
+Input: '?o?ob' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: '?r??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?g??' 
+	 Sequence size: 1
+Input: '?o?r??' 
+	 Sequence size: 3
+Input: 'y??' 
+	 Sequence size: 1
+Input: 'oy??' 
+	 Sequence size: 2
+Input: '??y?r??' 
+	 Sequence size: 3
+Input: '?o' 
+	 Sequence size: 1
+Input: '???r?' 
+	 Sequence size: 1
+Input: '???y' 
+	 Sequence size: 1
+Input: '?bb?v?' 
+	 Sequence size: 4
+Input: 'yv?ory' 
+	 Sequence size: 5
+Input: '???y?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '????g?r' 
+	 Sequence size: 3
+Input: '???' 
+	 Sequence size: 1
+Input: '?v' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?????r' 
+	 Sequence size: 1
+Input: '???v' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'ro' 
+	 Sequence size: 2
+Input: '?r??' 
+	 Sequence size: 1
+Input: '????g?' 
+	 Sequence size: 1
+Input: 'rb?' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: 'b' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '???y?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?o?' 
+	 Sequence size: 1
+Input: '?vr??' 
+	 Sequence size: 2
+Input: '??' 
+	 Sequence size: 1
+Input: 'o?' 
+	 Sequence size: 1
+Input: 'gr????' 
+	 Sequence size: 2
+Input: '???' 
+	 Sequence size: 1
+Input: 'v???r' 
+	 Sequence size: 3
+Input: 'r??yb' 
+	 Sequence size: 5
+Input: '???r' 
+	 Sequence size: 1
+Input: 'vv??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?v??' 
+	 Sequence size: 1
+Input: 'r??' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'g?r??' 
+	 Sequence size: 3
+Input: '?y' 
+	 Sequence size: 1
+Input: 'ov?????' 
+	 Sequence size: 2
+Input: '??v???g' 
+	 Sequence size: 3
+Input: 'g?y' 
+	 Sequence size: 3
+Input: '?ryr?r' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: 'v' 
+	 Sequence size: 1
+Input: 'r???b??' 
+	 Sequence size: 3
+Input: '?g?' 
+	 Sequence size: 1
+Input: 'v?y???' 
+	 Sequence size: 3
+Input: '??' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '??r???' 
+	 Sequence size: 1
+Input: 'o??' 
+	 Sequence size: 1
+Input: '?gov' 
+	 Sequence size: 3
+Input: '???' 
+	 Sequence size: 1
+Input: 'ro' 
+	 Sequence size: 2
+Input: 'y?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '?vb' 
+	 Sequence size: 2
+Input: 'bbr?' 
+	 Sequence size: 3
+Input: '????b?o' 
+	 Sequence size: 3
+Input: '?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'r??r' 
+	 Sequence size: 1
+Input: 'g?' 
+	 Sequence size: 1
+Input: 'g??o?v?' 
+	 Sequence size: 4
+Input: '?o??' 
+	 Sequence size: 1
+Input: 'go???r' 
+	 Sequence size: 3
+Input: 'rv' 
+	 Sequence size: 2
+Input: '??y?' 
+	 Sequence size: 1
+Input: 'v??y??g' 
+	 Sequence size: 4
+Input: 'r?' 
+	 Sequence size: 1
+Input: '??o' 
+	 Sequence size: 1
+Input: '?r????o' 
+	 Sequence size: 2
+Input: 'o??' 
+	 Sequence size: 1
+Input: 'rr????' 
+	 Sequence size: 1
+Input: '?o?????' 
+	 Sequence size: 1
+Input: '???????' 
+	 Sequence size: 1
+Input: 'og' 
+	 Sequence size: 2
+Input: 'b' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?rrr?v' 
+	 Sequence size: 5
+Input: 'r' 
+	 Sequence size: 1
+Input: 'yyrr??' 
+	 Sequence size: 4
+Input: 'vy???o?' 
+	 Sequence size: 3
+Input: 'yo???' 
+	 Sequence size: 2
+Input: '?vv' 
+	 Sequence size: 1
+Input: '????v??' 
+	 Sequence size: 1
+Input: 'yg?' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: 'o????' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: 'g???' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: 'v???' 
+	 Sequence size: 1
+Input: 'b?g???' 
+	 Sequence size: 3
+Input: '?yo??' 
+	 Sequence size: 2
+Input: '?????' 
+	 Sequence size: 1
+Input: '?g?????' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: 'o?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'r' 
+	 Sequence size: 1
+Input: 'o??y?' 
+	 Sequence size: 2
+Input: 'yb?' 
+	 Sequence size: 2
+Input: '????b??' 
+	 Sequence size: 1
+Input: '???g' 
+	 Sequence size: 1
+Input: 'b?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '???v' 
+	 Sequence size: 1
+Input: '??????' 
+	 Sequence size: 1
+Input: '?g?' 
+	 Sequence size: 1
+Input: '?yo??o?' 
+	 Sequence size: 3
+Input: '?' 
+	 Sequence size: 1
+Input: '??r???' 
+	 Sequence size: 1
+Input: '???br?' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: '???b??' 
+	 Sequence size: 1
+Input: 'bo' 
+	 Sequence size: 2
+Input: '???' 
+	 Sequence size: 1
+Input: '??o' 
+	 Sequence size: 1
+Input: '?g' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '??gob' 
+	 Sequence size: 3
+Input: '?g' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?b' 
+	 Sequence size: 1
+Input: '??????' 
+	 Sequence size: 1
+Input: '???????' 
+	 Sequence size: 1
+Input: '?y?' 
+	 Sequence size: 1
+Input: 'g???' 
+	 Sequence size: 1
+Input: '??????' 
+	 Sequence size: 1
+Input: '??????o' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'v?' 
+	 Sequence size: 1
+Input: '?b?o' 
+	 Sequence size: 3
+Input: 'g?r??' 
+	 Sequence size: 3
+Input: '??y?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?vob?' 
+	 Sequence size: 3
+Input: '???' 
+	 Sequence size: 1
+Input: '?o???' 
+	 Sequence size: 1
+Input: 'y???y' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'o??v' 
+	 Sequence size: 2
+Input: '???g' 
+	 Sequence size: 1
+Input: '?y' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '??r' 
+	 Sequence size: 1
+Input: '???b' 
+	 Sequence size: 1
+Input: 'b?' 
+	 Sequence size: 1
+Input: 'y?b?y?v' 
+	 Sequence size: 5
+Input: 'oyb?' 
+	 Sequence size: 3
+Input: '????' 
+	 Sequence size: 1
+Input: '?v??y' 
+	 Sequence size: 2
+Input: '??b' 
+	 Sequence size: 1
+Input: '?bgo' 
+	 Sequence size: 3
+Input: 'b?' 
+	 Sequence size: 1
+Input: 'r????' 
+	 Sequence size: 1
+Input: '??r' 
+	 Sequence size: 1
+Input: 'g' 
+	 Sequence size: 1
+Input: 'o??r??' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: 'v??o' 
+	 Sequence size: 2
+Input: '?????' 
+	 Sequence size: 1
+Input: '?b??' 
+	 Sequence size: 1
+Input: 'gg??r?' 
+	 Sequence size: 5
+Input: 'y' 
+	 Sequence size: 1
+Input: 'rb' 
+	 Sequence size: 2
+Input: '?v' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '???o?' 
+	 Sequence size: 1
+Input: '?y?' 
+	 Sequence size: 1
+Input: 'r???b??' 
+	 Sequence size: 3
+Input: '?b' 
+	 Sequence size: 1
+Input: '?g' 
+	 Sequence size: 1
+Input: 'v??' 
+	 Sequence size: 1
+Input: 'b??by' 
+	 Sequence size: 3
+Input: 'vv?v' 
+	 Sequence size: 1
+Input: '??rr' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?g' 
+	 Sequence size: 1
+Input: '??o' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?o?y?or' 
+	 Sequence size: 4
+Input: 'y??' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: 'gv???' 
+	 Sequence size: 2
+Input: 'b?o?' 
+	 Sequence size: 3
+Input: '?g??b?v' 
+	 Sequence size: 4
+Input: '????yo' 
+	 Sequence size: 2
+Input: 'o?y????' 
+	 Sequence size: 3
+Input: 'v' 
+	 Sequence size: 1
+Input: '??????' 
+	 Sequence size: 1
+Input: '???g??y' 
+	 Sequence size: 2
+Input: 'oy??y?' 
+	 Sequence size: 3
+Input: '??v?' 
+	 Sequence size: 1
+Input: 'g?r?' 
+	 Sequence size: 3
+Input: '???bbb?' 
+	 Sequence size: 1
+Input: '???????' 
+	 Sequence size: 1
+Input: '??o' 
+	 Sequence size: 1
+Input: 'g????y?' 
+	 Sequence size: 2
+Input: '?y????r' 
+	 Sequence size: 2
+Input: 'brg??o?' 
+	 Sequence size: 6
+Input: '???g?g?' 
+	 Sequence size: 1
+Input: 'rg??' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: '??ob?o' 
+	 Sequence size: 3
+Input: '?y?????' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '??y?g' 
+	 Sequence size: 3
+Input: '??' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?v???' 
+	 Sequence size: 1
+Input: 'v???' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: 'g???bg?' 
+	 Sequence size: 3
+Input: 'r?y' 
+	 Sequence size: 3
+Input: '?o?y' 
+	 Sequence size: 3
+Input: 'b??' 
+	 Sequence size: 1
+Input: 'v?' 
+	 Sequence size: 1
+Input: 'o?' 
+	 Sequence size: 1
+Input: '???y??g' 
+	 Sequence size: 2
+Input: '??b???' 
+	 Sequence size: 1
+Input: '???g?o?' 
+	 Sequence size: 3
+Input: '????g??' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: 'ygb' 
+	 Sequence size: 3
+Input: 'b???ov' 
+	 Sequence size: 3
+Input: '?' 
+	 Sequence size: 1
+Input: '?b' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '?v?o?g?' 
+	 Sequence size: 3
+Input: 'b???' 
+	 Sequence size: 1
+Input: 'b?gv??' 
+	 Sequence size: 4
+Input: '??v??r?' 
+	 Sequence size: 2
+Input: 'o' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: '?y' 
+	 Sequence size: 1
+Input: '??v?' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: 'v?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'rv??' 
+	 Sequence size: 2
+Input: 'v??y??' 
+	 Sequence size: 2
+Input: 'v?b' 
+	 Sequence size: 3
+Input: '?r' 
+	 Sequence size: 1
+Input: 'gv???' 
+	 Sequence size: 2
+Input: '???g???' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: 'r?b?v?' 
+	 Sequence size: 3
+Input: '?' 
+	 Sequence size: 1
+Input: '??????' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: '?ooyg' 
+	 Sequence size: 4
+Input: '?o?r?' 
+	 Sequence size: 3
+Input: 'o?' 
+	 Sequence size: 1
+Input: 'ob?' 
+	 Sequence size: 2
+Input: 'y?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'vyyob?' 
+	 Sequence size: 5
+Input: 'y?yob?y' 
+	 Sequence size: 5
+Input: '????b?' 
+	 Sequence size: 1
+Input: 'o??r?o?' 
+	 Sequence size: 4
+Input: '?????y' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: '?vb?y' 
+	 Sequence size: 4
+Input: '?????' 
+	 Sequence size: 1
+Input: 'vg???' 
+	 Sequence size: 2
+Input: '?????' 
+	 Sequence size: 1
+Input: '?b??oy?' 
+	 Sequence size: 5
+Input: '???ov' 
+	 Sequence size: 2
+Input: '??b?r?o' 
+	 Sequence size: 3
+Input: '???' 
+	 Sequence size: 1
+Input: '??o?v?y' 
+	 Sequence size: 3
+Input: 'o???' 
+	 Sequence size: 1
+Input: '?v?b' 
+	 Sequence size: 3
+Input: '?yvov??' 
+	 Sequence size: 4
+Input: 'go?yo' 
+	 Sequence size: 5
+Input: 'gr?y' 
+	 Sequence size: 4
+Input: '??????' 
+	 Sequence size: 1
+Input: 'bo' 
+	 Sequence size: 2
+Input: 'g?' 
+	 Sequence size: 1
+Input: 'y????b?' 
+	 Sequence size: 2
+Input: '???v?g' 
+	 Sequence size: 3
+Input: 'b?v?bo' 
+	 Sequence size: 4
+Input: '????g?' 
+	 Sequence size: 1
+Input: '?y' 
+	 Sequence size: 1
+Input: '??r' 
+	 Sequence size: 1
+Input: '????b?o' 
+	 Sequence size: 3
+Input: 'r?o?' 
+	 Sequence size: 3
+Input: 'y?' 
+	 Sequence size: 1
+Input: '???yo??' 
+	 Sequence size: 2
+Input: '??go?o' 
+	 Sequence size: 2
+Input: '??vy' 
+	 Sequence size: 2
+Input: '??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '???o?r' 
+	 Sequence size: 3
+Input: '???????' 
+	 Sequence size: 1
+Input: '?g?????' 
+	 Sequence size: 1
+Input: 'ogy?ov?' 
+	 Sequence size: 6
+Input: '???' 
+	 Sequence size: 1
+Input: '?r??ogy' 
+	 Sequence size: 6
+Input: '????vo' 
+	 Sequence size: 2
+Input: 'b?yg' 
+	 Sequence size: 4
+Input: '??' 
+	 Sequence size: 1
+Input: '??o??r' 
+	 Sequence size: 2
+Input: 'yov??' 
+	 Sequence size: 3
+Input: '??o???' 
+	 Sequence size: 1
+Input: 'ov??b??' 
+	 Sequence size: 5
+Input: '?g' 
+	 Sequence size: 1
+Input: 'g??og??' 
+	 Sequence size: 2
+Input: 'y???b?' 
+	 Sequence size: 3
+Input: 'r' 
+	 Sequence size: 1
+Input: '???oy' 
+	 Sequence size: 2
+Input: '??' 
+	 Sequence size: 1
+Input: 'g?' 
+	 Sequence size: 1
+Input: '?o' 
+	 Sequence size: 1
+Input: 'y' 
+	 Sequence size: 1
+Input: '??????' 
+	 Sequence size: 1
+Input: '???yr??' 
+	 Sequence size: 2
+Input: 'o??v' 
+	 Sequence size: 2
+Input: '??bb?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'o' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: 'b?' 
+	 Sequence size: 1
+Input: '?r?' 
+	 Sequence size: 1
+Input: 'b' 
+	 Sequence size: 1
+Input: 'v??' 
+	 Sequence size: 1
+Input: 'bb??' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: 'r?r??v?' 
+	 Sequence size: 2
+Input: '???g?' 
+	 Sequence size: 1
+Input: '?bb?o?' 
+	 Sequence size: 4
+Input: 'b??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'gr???' 
+	 Sequence size: 2
+Input: 'gy' 
+	 Sequence size: 2
+Input: '??' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '????v?g' 
+	 Sequence size: 3
+Input: '?g??r?g' 
+	 Sequence size: 4
+Input: '?b?r?g' 
+	 Sequence size: 3
+Input: '??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'o' 
+	 Sequence size: 1
+Input: 'v??b' 
+	 Sequence size: 2
+Input: '???' 
+	 Sequence size: 1
+Input: '???vgg?' 
+	 Sequence size: 3
+Input: 'ov??r' 
+	 Sequence size: 5
+Input: '???gb?' 
+	 Sequence size: 2
+Input: 'v?' 
+	 Sequence size: 1
+Input: '?vo??' 
+	 Sequence size: 2
+Input: 'rr??gg?' 
+	 Sequence size: 6
+Input: 'ov?v??' 
+	 Sequence size: 2
+Input: '???rgy' 
+	 Sequence size: 3
+Input: '??' 
+	 Sequence size: 1
+Input: 'yg??' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: 'r???ogb' 
+	 Sequence size: 7
+Input: '???r??v' 
+	 Sequence size: 2
+Input: 'bov' 
+	 Sequence size: 3
+Input: '???????' 
+	 Sequence size: 1
+Input: 'r' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: 'g????' 
+	 Sequence size: 1
+Input: '???og?' 
+	 Sequence size: 2
+Input: '???' 
+	 Sequence size: 1
+Input: 'b??y?ob' 
+	 Sequence size: 4
+Input: '??oo?' 
+	 Sequence size: 1
+Input: '????g' 
+	 Sequence size: 1
+Input: 'y?y???v' 
+	 Sequence size: 5
+Input: 'v' 
+	 Sequence size: 1
+Input: 'v???y?o' 
+	 Sequence size: 5
+Input: 'o' 
+	 Sequence size: 1
+Input: 'v??' 
+	 Sequence size: 1
+Input: '?r??bg' 
+	 Sequence size: 5
+Input: '?y?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'v?' 
+	 Sequence size: 1
+Input: 'g?g???' 
+	 Sequence size: 1
+Input: 'yb?yv' 
+	 Sequence size: 5
+Input: 'v???oo?' 
+	 Sequence size: 3
+Input: 'b?' 
+	 Sequence size: 1
+Input: 'g???' 
+	 Sequence size: 1
+Input: '???b?y' 
+	 Sequence size: 3
+Input: '?' 
+	 Sequence size: 1
+Input: '?v' 
+	 Sequence size: 1
+Input: 'gyv????' 
+	 Sequence size: 3
+Input: '?gbo???' 
+	 Sequence size: 3
+Input: '????y?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'g??' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '???g??' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '?yy?v?' 
+	 Sequence size: 4
+Input: '??' 
+	 Sequence size: 1
+Input: '?vr???' 
+	 Sequence size: 2
+Input: 'yv?' 
+	 Sequence size: 2
+Input: 'g???' 
+	 Sequence size: 1
+Input: '??v' 
+	 Sequence size: 1
+Input: '??y?' 
+	 Sequence size: 1
+Input: 'g?????' 
+	 Sequence size: 1
+Input: 'y???o?b' 
+	 Sequence size: 5
+Input: '????' 
+	 Sequence size: 1
+Input: 'y' 
+	 Sequence size: 1
+Input: '?g????' 
+	 Sequence size: 1
+Input: 'r???' 
+	 Sequence size: 1
+Input: 'rbv?' 
+	 Sequence size: 3
+Input: '?r?rb' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: 'r??v??' 
+	 Sequence size: 2
+Input: 'y?rg?g?' 
+	 Sequence size: 4
+Input: 'o' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: 'r' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'o??y??' 
+	 Sequence size: 2
+Input: '??' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: 'y' 
+	 Sequence size: 1
+Input: '???oy' 
+	 Sequence size: 2
+Input: '???' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: '???????' 
+	 Sequence size: 1
+Input: '???o?bg' 
+	 Sequence size: 4
+Input: '???????' 
+	 Sequence size: 1
+Input: '?v??' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'o' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?r?r' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '??v?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '??r' 
+	 Sequence size: 1
+Input: 'byvo' 
+	 Sequence size: 4
+Input: 'b?vg?y?' 
+	 Sequence size: 4
+Input: '?byv?r' 
+	 Sequence size: 5
+Input: '?vy?go' 
+	 Sequence size: 5
+Input: '?b??' 
+	 Sequence size: 1
+Input: '??y?' 
+	 Sequence size: 1
+Input: 'o??o?' 
+	 Sequence size: 1
+Input: '???????' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?o' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '?y???g' 
+	 Sequence size: 3
+Input: 'vy' 
+	 Sequence size: 2
+Input: '??g??' 
+	 Sequence size: 1
+Input: 'gvg?y' 
+	 Sequence size: 5
+Input: 'g?g' 
+	 Sequence size: 1
+Input: '?o??r?' 
+	 Sequence size: 2
+Input: '???y??' 
+	 Sequence size: 1
+Input: 'y??' 
+	 Sequence size: 1
+Input: '?r?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'bvb??' 
+	 Sequence size: 2
+Input: '???v?' 
+	 Sequence size: 1
+Input: '????v' 
+	 Sequence size: 1
+Input: 'b?o' 
+	 Sequence size: 3
+Input: '????' 
+	 Sequence size: 1
+Input: '???oyy' 
+	 Sequence size: 3
+Input: '?o' 
+	 Sequence size: 1
+Input: 'r???g??' 
+	 Sequence size: 3
+Input: 'y?' 
+	 Sequence size: 1
+Input: '?y?' 
+	 Sequence size: 1
+Input: 'v??' 
+	 Sequence size: 1
+Input: '???go' 
+	 Sequence size: 2
+Input: 'b?r?yb?' 
+	 Sequence size: 5
+Input: '?rgv???' 
+	 Sequence size: 3
+Input: '??' 
+	 Sequence size: 1
+Input: '??gg' 
+	 Sequence size: 1
+Input: '???o??' 
+	 Sequence size: 1
+Input: '??bvg?' 
+	 Sequence size: 3
+Input: '????b??' 
+	 Sequence size: 1
+Input: 'r?v?v' 
+	 Sequence size: 3
+Input: '????r?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?v???' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '??????' 
+	 Sequence size: 1
+Input: '?????r?' 
+	 Sequence size: 1
+Input: 'r??b?y' 
+	 Sequence size: 4
+Input: '?by?y??' 
+	 Sequence size: 2
+Input: 'v???' 
+	 Sequence size: 1
+Input: '??gr??' 
+	 Sequence size: 2
+Input: '?y?' 
+	 Sequence size: 1
+Input: '?y?' 
+	 Sequence size: 1
+Input: '??b' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '??????' 
+	 Sequence size: 1
+Input: '???o' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '?b?o' 
+	 Sequence size: 3
+Input: '??' 
+	 Sequence size: 1
+Input: 'o?' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '?r?' 
+	 Sequence size: 1
+Input: 'v??o' 
+	 Sequence size: 2
+Input: 'b??????' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?o??v??' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: '???g?' 
+	 Sequence size: 1
+Input: '?rbyg?' 
+	 Sequence size: 4
+Input: '?b?v??' 
+	 Sequence size: 3
+Input: 'o' 
+	 Sequence size: 1
+Input: '???o' 
+	 Sequence size: 1
+Input: '?g??vr?' 
+	 Sequence size: 5
+Input: 'v??' 
+	 Sequence size: 1
+Input: '?or??' 
+	 Sequence size: 2
+Input: '??go?b' 
+	 Sequence size: 4
+Input: '?' 
+	 Sequence size: 1
+Input: '?v??' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?????o' 
+	 Sequence size: 1
+Input: 'v??' 
+	 Sequence size: 1
+Input: 'r?o?' 
+	 Sequence size: 3
+Input: 'v???v??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'v?????' 
+	 Sequence size: 1
+Input: 'v' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'vo?r???' 
+	 Sequence size: 4
+Input: '??vv?' 
+	 Sequence size: 1
+Input: '???b' 
+	 Sequence size: 1
+Input: 'rg?v' 
+	 Sequence size: 4
+Input: 'r?????y' 
+	 Sequence size: 4
+Input: '?v??' 
+	 Sequence size: 1
+Input: '?y??yg' 
+	 Sequence size: 3
+Input: 'b??vg' 
+	 Sequence size: 5
+Input: 'o?vg' 
+	 Sequence size: 4
+Input: '?????o' 
+	 Sequence size: 1
+Input: '?b????g' 
+	 Sequence size: 2
+Input: '?v??' 
+	 Sequence size: 1
+Input: '??o' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'ggv??' 
+	 Sequence size: 3
+Input: '?govvy?' 
+	 Sequence size: 5
+Input: '??yry' 
+	 Sequence size: 2
+Input: '?b?y' 
+	 Sequence size: 3
+Input: '?o??o?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'g' 
+	 Sequence size: 1
+Input: '?yv' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'r' 
+	 Sequence size: 1
+Input: '??y?' 
+	 Sequence size: 1
+Input: '???gyg' 
+	 Sequence size: 2
+Input: 'b' 
+	 Sequence size: 1
+Input: 'bb??g??' 
+	 Sequence size: 5
+Input: '???' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '?????g' 
+	 Sequence size: 1
+Input: '??g' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: '????r?' 
+	 Sequence size: 1
+Input: 'v?oo' 
+	 Sequence size: 4
+Input: '?v' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: 'v??' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?o?o??' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '???v???' 
+	 Sequence size: 1
+Input: '?r' 
+	 Sequence size: 1
+Input: '??g?b??' 
+	 Sequence size: 3
+Input: 'gro???' 
+	 Sequence size: 3
+Input: '?rgyvbo' 
+	 Sequence size: 6
+Input: '???' 
+	 Sequence size: 1
+Input: 'b?v???y' 
+	 Sequence size: 5
+Input: '????o?g' 
+	 Sequence size: 3
+Input: '?o' 
+	 Sequence size: 1
+Input: 'rbo' 
+	 Sequence size: 3
+Input: 'r????' 
+	 Sequence size: 1
+Input: 'b??' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '????b??' 
+	 Sequence size: 1
+Input: 'g?r' 
+	 Sequence size: 3
+Input: '??o?' 
+	 Sequence size: 1
+Input: '??b??' 
+	 Sequence size: 1
+Input: '?b??' 
+	 Sequence size: 1
+Input: 'vy?y???' 
+	 Sequence size: 2
+Input: 'r?o???' 
+	 Sequence size: 3
+Input: 'v???' 
+	 Sequence size: 1
+Input: 'r??' 
+	 Sequence size: 1
+Input: '???????' 
+	 Sequence size: 1
+Input: '?b?????' 
+	 Sequence size: 1
+Input: '?r' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'v??vg?' 
+	 Sequence size: 3
+Input: '?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'y?????' 
+	 Sequence size: 1
+Input: '?gvb?y' 
+	 Sequence size: 5
+Input: '?o????' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'r?' 
+	 Sequence size: 1
+Input: '?br?' 
+	 Sequence size: 2
+Input: '??r??b?' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: '???rr' 
+	 Sequence size: 1
+Input: '?r?o???' 
+	 Sequence size: 3
+Input: 'bb????y' 
+	 Sequence size: 4
+Input: '??' 
+	 Sequence size: 1
+Input: '?g?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'vy?ob?o' 
+	 Sequence size: 7
+Input: '??ob?' 
+	 Sequence size: 2
+Input: 'b' 
+	 Sequence size: 1
+Input: '??b' 
+	 Sequence size: 1
+Input: 'gg' 
+	 Sequence size: 1
+Input: 'bv??o' 
+	 Sequence size: 5
+Input: 'r?' 
+	 Sequence size: 1
+Input: 'ovry' 
+	 Sequence size: 4
+Input: '???o??' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?y?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'r' 
+	 Sequence size: 1
+Input: 'g??g???' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '??bo?' 
+	 Sequence size: 2
+Input: '???' 
+	 Sequence size: 1
+Input: '??????' 
+	 Sequence size: 1
+Input: 'r???o?' 
+	 Sequence size: 3
+Input: '?' 
+	 Sequence size: 1
+Input: 'b?' 
+	 Sequence size: 1
+Input: 'vy???v' 
+	 Sequence size: 3
+Input: '?g?v' 
+	 Sequence size: 3
+Input: '?yvy???' 
+	 Sequence size: 2
+Input: 'o?go?' 
+	 Sequence size: 3
+Input: 'o?????' 
+	 Sequence size: 1
+Input: '??vy?' 
+	 Sequence size: 2
+Input: 'g' 
+	 Sequence size: 1
+Input: 'orgb?' 
+	 Sequence size: 4
+Input: '??rv' 
+	 Sequence size: 2
+Input: 'v??' 
+	 Sequence size: 1
+Input: '???g?b?' 
+	 Sequence size: 3
+Input: 'b??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: 'o?' 
+	 Sequence size: 1
+Input: '?g?' 
+	 Sequence size: 1
+Input: '??o???' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?g????' 
+	 Sequence size: 1
+Input: '???v?g' 
+	 Sequence size: 3
+Input: 'b' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '????vy?' 
+	 Sequence size: 2
+Input: '???o' 
+	 Sequence size: 1
+Input: 'r????' 
+	 Sequence size: 1
+Input: 'br?r??' 
+	 Sequence size: 2
+Input: 'r?' 
+	 Sequence size: 1
+Input: '?b?' 
+	 Sequence size: 1
+Input: '??o' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '??y' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: 'g' 
+	 Sequence size: 1
+Input: '??r???' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: 'g' 
+	 Sequence size: 1
+Input: 'g?y?' 
+	 Sequence size: 3
+Input: '??v????' 
+	 Sequence size: 1
+Input: '?b' 
+	 Sequence size: 1
+Input: 'o??o?o' 
+	 Sequence size: 1
+Input: '???ryr' 
+	 Sequence size: 2
+Input: 'g???o??' 
+	 Sequence size: 3
+Input: 'v?????' 
+	 Sequence size: 1
+Input: '???y?g?' 
+	 Sequence size: 3
+Input: '?' 
+	 Sequence size: 1
+Input: 'gbo' 
+	 Sequence size: 3
+Input: '?g??b??' 
+	 Sequence size: 2
+Input: '??' 
+	 Sequence size: 1
+Input: 'b?' 
+	 Sequence size: 1
+Input: '?r?y?v' 
+	 Sequence size: 3
+Input: 'y????v?' 
+	 Sequence size: 2
+Input: 'b???r??' 
+	 Sequence size: 3
+Input: 'yv' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: 'b?' 
+	 Sequence size: 1
+Input: '???o' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?b' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '??????' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: 'o?' 
+	 Sequence size: 1
+Input: 'g' 
+	 Sequence size: 1
+Input: 'o?g' 
+	 Sequence size: 3
+Input: '??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?g?????' 
+	 Sequence size: 1
+Input: '?g?b' 
+	 Sequence size: 3
+Input: 'r???' 
+	 Sequence size: 1
+Input: 'o?by??y' 
+	 Sequence size: 5
+Input: '??' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: 'o?????' 
+	 Sequence size: 1
+Input: '?o?r???' 
+	 Sequence size: 3
+Input: '?b?' 
+	 Sequence size: 1
+Input: '??ov?b' 
+	 Sequence size: 4
+Input: 'b' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?b' 
+	 Sequence size: 1
+Input: '?v' 
+	 Sequence size: 1
+Input: '??oo?' 
+	 Sequence size: 1
+Input: '?rv?' 
+	 Sequence size: 2
+Input: '??b?v?' 
+	 Sequence size: 3
+Input: '??v?yv' 
+	 Sequence size: 3
+Input: 'rry?' 
+	 Sequence size: 3
+Input: '???' 
+	 Sequence size: 1
+Input: 'v???y?' 
+	 Sequence size: 3
+Input: '??rg?' 
+	 Sequence size: 2
+Input: 'yb???y' 
+	 Sequence size: 3
+Input: 'gy?' 
+	 Sequence size: 2
+Input: '??b??' 
+	 Sequence size: 1
+Input: 'y?' 
+	 Sequence size: 1
+Input: '??go' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: 'o?????o' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: 'grrv' 
+	 Sequence size: 4
+Input: 'b???' 
+	 Sequence size: 1
+Input: 'r??oy' 
+	 Sequence size: 5
+Input: 'b?b' 
+	 Sequence size: 1
+Input: 'b?g?og' 
+	 Sequence size: 3
+Input: 'o?' 
+	 Sequence size: 1
+Input: '????y?' 
+	 Sequence size: 1
+Input: '?bv' 
+	 Sequence size: 2
+Input: 'o' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: 'y??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'b??' 
+	 Sequence size: 1
+Input: '??y?' 
+	 Sequence size: 1
+Input: '???g?' 
+	 Sequence size: 1
+Input: 'oy' 
+	 Sequence size: 2
+Input: 'ov?oro?' 
+	 Sequence size: 5
+Input: '?o' 
+	 Sequence size: 1
+Input: '?boo?y' 
+	 Sequence size: 5
+Input: 'y??' 
+	 Sequence size: 1
+Input: 'gr' 
+	 Sequence size: 2
+Input: '??yb??' 
+	 Sequence size: 2
+Input: '?v?' 
+	 Sequence size: 1
+Input: '??ob' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'gr???' 
+	 Sequence size: 2
+Input: '??' 
+	 Sequence size: 1
+Input: 'b' 
+	 Sequence size: 1
+Input: 'vg?y?' 
+	 Sequence size: 4
+Input: '??????' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '??r??y' 
+	 Sequence size: 2
+Input: 'r?o??g?' 
+	 Sequence size: 4
+Input: 'v???' 
+	 Sequence size: 1
+Input: 'y?g???' 
+	 Sequence size: 3
+Input: 'rv???' 
+	 Sequence size: 2
+Input: 'b???' 
+	 Sequence size: 1
+Input: '??v' 
+	 Sequence size: 1
+Input: '?b?g??v' 
+	 Sequence size: 4
+Input: '?' 
+	 Sequence size: 1
+Input: '???b?y' 
+	 Sequence size: 3
+Input: 'g?r????' 
+	 Sequence size: 3
+Input: 'r??v?' 
+	 Sequence size: 2
+Input: '??v' 
+	 Sequence size: 1
+Input: '??????' 
+	 Sequence size: 1
+Input: 'v' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: 'y????' 
+	 Sequence size: 1
+Input: 'b?gr' 
+	 Sequence size: 4
+Input: '?bb??' 
+	 Sequence size: 1
+Input: '?g' 
+	 Sequence size: 1
+Input: 'v??ygr?' 
+	 Sequence size: 6
+Input: '?' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: 'g??' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '??g?v' 
+	 Sequence size: 3
+Input: '????' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: 'bg???v?' 
+	 Sequence size: 3
+Input: '???' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '?b??' 
+	 Sequence size: 1
+Input: 'o??' 
+	 Sequence size: 1
+Input: '??o??g?' 
+	 Sequence size: 2
+Input: 'g?o' 
+	 Sequence size: 3
+Input: '????v' 
+	 Sequence size: 1
+Input: '?oo' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: '??v' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: 'o?b' 
+	 Sequence size: 3
+Input: 'y??' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'by???' 
+	 Sequence size: 2
+Input: '???' 
+	 Sequence size: 1
+Input: '???o???' 
+	 Sequence size: 1
+Input: '?y????' 
+	 Sequence size: 1
+Input: '???bo' 
+	 Sequence size: 2
+Input: '?y' 
+	 Sequence size: 1
+Input: '?b' 
+	 Sequence size: 1
+Input: 'o?g???' 
+	 Sequence size: 3
+Input: 'o????' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '?g' 
+	 Sequence size: 1
+Input: 'y?????' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: 'o' 
+	 Sequence size: 1
+Input: 'y?' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: 'rv' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: '?y' 
+	 Sequence size: 1
+Input: 'v?o??gg' 
+	 Sequence size: 7
+Input: '?yo??' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: 'rg??' 
+	 Sequence size: 2
+Input: '?y??r' 
+	 Sequence size: 2
+Input: 'g???' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '??yv???' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'by??g' 
+	 Sequence size: 5
+Input: '?' 
+	 Sequence size: 1
+Input: 'g?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?y' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: 'yo????' 
+	 Sequence size: 2
+Input: '????o??' 
+	 Sequence size: 1
+Input: '??br?go' 
+	 Sequence size: 5
+Input: '???????' 
+	 Sequence size: 1
+Input: '????v' 
+	 Sequence size: 1
+Input: '?v?o?r?' 
+	 Sequence size: 3
+Input: 'g??' 
+	 Sequence size: 1
+Input: 'y?' 
+	 Sequence size: 1
+Input: '???g' 
+	 Sequence size: 1
+Input: 'vg????' 
+	 Sequence size: 2
+Input: 'v????r?' 
+	 Sequence size: 2
+Input: '?v????' 
+	 Sequence size: 1
+Input: 'r????' 
+	 Sequence size: 1
+Input: '???????' 
+	 Sequence size: 1
+Input: '?oy?' 
+	 Sequence size: 2
+Input: 'b?v?g' 
+	 Sequence size: 3
+Input: '??????' 
+	 Sequence size: 1
+Input: '??b????' 
+	 Sequence size: 1
+Input: '???r?' 
+	 Sequence size: 1
+Input: '????g?' 
+	 Sequence size: 1
+Input: '??????' 
+	 Sequence size: 1
+Input: '?by????' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: '??v?' 
+	 Sequence size: 1
+Input: '???by?' 
+	 Sequence size: 2
+Input: 'go?????' 
+	 Sequence size: 2
+Input: 'r?yo?y' 
+	 Sequence size: 4
+Input: '?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'o??bo?' 
+	 Sequence size: 2
+Input: '??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'b??o' 
+	 Sequence size: 2
+Input: '???r?' 
+	 Sequence size: 1
+Input: '????bb?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '??g????' 
+	 Sequence size: 1
+Input: 'y????' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '???????' 
+	 Sequence size: 1
+Input: '????oyv' 
+	 Sequence size: 3
+Input: 'ory??g' 
+	 Sequence size: 6
+Input: '?' 
+	 Sequence size: 1
+Input: 'b?????' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '?v???' 
+	 Sequence size: 1
+Input: 'gbogr' 
+	 Sequence size: 5
+Input: '??r?o?o' 
+	 Sequence size: 3
+Input: '??v' 
+	 Sequence size: 1
+Input: 'g???' 
+	 Sequence size: 1
+Input: '??v?' 
+	 Sequence size: 1
+Input: '?vy???' 
+	 Sequence size: 2
+Input: '?rb?v' 
+	 Sequence size: 4
+Input: 'r?????' 
+	 Sequence size: 1
+Input: 'b?gybvr' 
+	 Sequence size: 7
+Input: '????' 
+	 Sequence size: 1
+Input: '?v?r' 
+	 Sequence size: 3
+Input: '?v??r' 
+	 Sequence size: 2
+Input: '???????' 
+	 Sequence size: 1
+Input: '?v?' 
+	 Sequence size: 1
+Input: 'yrr?g?' 
+	 Sequence size: 5
+Input: 'g?v?' 
+	 Sequence size: 3
+Input: '?' 
+	 Sequence size: 1
+Input: '???b??' 
+	 Sequence size: 1
+Input: '??????' 
+	 Sequence size: 1
+Input: '?oggvv?' 
+	 Sequence size: 5
+Input: '???o?' 
+	 Sequence size: 1
+Input: '??g??' 
+	 Sequence size: 1
+Input: 'v??ov?' 
+	 Sequence size: 2
+Input: 'o?o?' 
+	 Sequence size: 1
+Input: '???r???' 
+	 Sequence size: 1
+Input: 'y???' 
+	 Sequence size: 1
+Input: 'b' 
+	 Sequence size: 1
+Input: 'g' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: '??gyg??' 
+	 Sequence size: 2
+Input: '??g?b??' 
+	 Sequence size: 3
+Input: '??v?' 
+	 Sequence size: 1
+Input: 'b?o' 
+	 Sequence size: 3
+Input: '?' 
+	 Sequence size: 1
+Input: '?v' 
+	 Sequence size: 1
+Input: '?????b' 
+	 Sequence size: 1
+Input: 'g' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'v????' 
+	 Sequence size: 1
+Input: '?gb' 
+	 Sequence size: 2
+Input: 'ggv??' 
+	 Sequence size: 3
+Input: 'v?' 
+	 Sequence size: 1
+Input: 'g???r?' 
+	 Sequence size: 3
+Input: 'v????' 
+	 Sequence size: 1
+Input: '??bv?' 
+	 Sequence size: 2
+Input: 'b?og?o?' 
+	 Sequence size: 4
+Input: '???b??' 
+	 Sequence size: 1
+Input: 'y?g???' 
+	 Sequence size: 3
+Input: '?r?r' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '??v?' 
+	 Sequence size: 1
+Input: '???r??' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'o?????r' 
+	 Sequence size: 4
+Input: '?' 
+	 Sequence size: 1
+Input: '?o' 
+	 Sequence size: 1
+Input: 'yv?o?' 
+	 Sequence size: 4
+Input: '??y???' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: 'o' 
+	 Sequence size: 1
+Input: '???br?' 
+	 Sequence size: 2
+Input: '????' 
+	 Sequence size: 1
+Input: '?ob?' 
+	 Sequence size: 2
+Input: 'vo??v?y' 
+	 Sequence size: 4
+Input: 'by' 
+	 Sequence size: 2
+Input: '?vyg' 
+	 Sequence size: 3
+Input: '???' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'o???b?r' 
+	 Sequence size: 5
+Input: 'vyo?g' 
+	 Sequence size: 5
+Input: '?b??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'r?v' 
+	 Sequence size: 3
+Input: '?o???' 
+	 Sequence size: 1
+Input: '??v??r' 
+	 Sequence size: 2
+Input: 'vyg?o?' 
+	 Sequence size: 5
+Input: '??' 
+	 Sequence size: 1
+Input: '???oyv?' 
+	 Sequence size: 3
+Input: '?ggg???' 
+	 Sequence size: 1
+Input: 'r?' 
+	 Sequence size: 1
+Input: 'v??' 
+	 Sequence size: 1
+Input: 'b????' 
+	 Sequence size: 1
+Input: '?y???v?' 
+	 Sequence size: 3
+Input: '?v?r' 
+	 Sequence size: 3
+Input: 'g??r' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: 'rr' 
+	 Sequence size: 1
+Input: 'ybg?r?' 
+	 Sequence size: 5
+Input: '?br' 
+	 Sequence size: 2
+Input: '?grr?yb' 
+	 Sequence size: 6
+Input: '?' 
+	 Sequence size: 1
+Input: '?o?????' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'g??????' 
+	 Sequence size: 1
+Input: 'y' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '??y???' 
+	 Sequence size: 1
+Input: 'o' 
+	 Sequence size: 1
+Input: '???b?' 
+	 Sequence size: 1
+Input: '?v' 
+	 Sequence size: 1
+Input: 'rb????' 
+	 Sequence size: 2
+Input: '??y?br' 
+	 Sequence size: 4
+Input: 'o?v?' 
+	 Sequence size: 3
+Input: '??????v' 
+	 Sequence size: 1
+Input: 'vbo?' 
+	 Sequence size: 3
+Input: '????v?v' 
+	 Sequence size: 1
+Input: '??????' 
+	 Sequence size: 1
+Input: '?rb' 
+	 Sequence size: 2
+Input: 'b???' 
+	 Sequence size: 1
+Input: '??g' 
+	 Sequence size: 1
+Input: 'g???' 
+	 Sequence size: 1
+Input: '?b' 
+	 Sequence size: 1
+Input: 'r???o??' 
+	 Sequence size: 3
+Input: 'v?' 
+	 Sequence size: 1
+Input: 'g?yy?' 
+	 Sequence size: 4
+Input: 'v?' 
+	 Sequence size: 1
+Input: '??v?' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: '???g?' 
+	 Sequence size: 1
+Input: '?o???' 
+	 Sequence size: 1
+Input: '?grv?yy' 
+	 Sequence size: 6
+Input: '?bor??g' 
+	 Sequence size: 6
+Input: '?rr???' 
+	 Sequence size: 1
+Input: 'y?rv???' 
+	 Sequence size: 4
+Input: '???????' 
+	 Sequence size: 1
+Input: 'vvg???' 
+	 Sequence size: 3
+Input: '?' 
+	 Sequence size: 1
+Input: '????o' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '??g?y??' 
+	 Sequence size: 3
+Input: 'y' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'y' 
+	 Sequence size: 1
+Input: '??g' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '??o?' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: 'vygv' 
+	 Sequence size: 3
+Input: '?g?g' 
+	 Sequence size: 1
+Input: '?v?' 
+	 Sequence size: 1
+Input: 'y?r?r' 
+	 Sequence size: 3
+Input: '?rr??y?' 
+	 Sequence size: 5
+Input: '?y' 
+	 Sequence size: 1
+Input: 'ov' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: '??????' 
+	 Sequence size: 1
+Input: 'o?yo??' 
+	 Sequence size: 3
+Input: '??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '??g?g' 
+	 Sequence size: 1
+Input: '???????' 
+	 Sequence size: 1
+Input: '??v???' 
+	 Sequence size: 1
+Input: 'o??' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: 'g??????' 
+	 Sequence size: 1
+Input: 'ygr?' 
+	 Sequence size: 3
+Input: '??vy' 
+	 Sequence size: 2
+Input: 'bor' 
+	 Sequence size: 3
+Input: 'by' 
+	 Sequence size: 2
+Input: '??g' 
+	 Sequence size: 1
+Input: 'o?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'g' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'gg?g???' 
+	 Sequence size: 1
+Input: '?y???b?' 
+	 Sequence size: 3
+Input: '?b?vgo?' 
+	 Sequence size: 5
+Input: '?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'g?' 
+	 Sequence size: 1
+Input: '????yo' 
+	 Sequence size: 2
+Input: 'r??b??' 
+	 Sequence size: 2
+Input: '????g?' 
+	 Sequence size: 1
+Input: '??b?' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '???????' 
+	 Sequence size: 1
+Input: '??b' 
+	 Sequence size: 1
+Input: '???r??' 
+	 Sequence size: 1
+Input: 'y?rgr' 
+	 Sequence size: 5
+Input: '?' 
+	 Sequence size: 1
+Input: '???????' 
+	 Sequence size: 1
+Input: '?v??' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '??g???' 
+	 Sequence size: 1
+Input: '??b?o?r' 
+	 Sequence size: 3
+Input: '?' 
+	 Sequence size: 1
+Input: 'g??' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '???v??' 
+	 Sequence size: 1
+Input: '???????' 
+	 Sequence size: 1
+Input: 'vgg??o?' 
+	 Sequence size: 6
+Input: '??vg?r' 
+	 Sequence size: 4
+Input: '???' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: 'vo??b?' 
+	 Sequence size: 5
+Input: '????v' 
+	 Sequence size: 1
+Input: '?v??' 
+	 Sequence size: 1
+Input: 'y' 
+	 Sequence size: 1
+Input: '???rg' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: 'bv' 
+	 Sequence size: 2
+Input: '?y???' 
+	 Sequence size: 1
+Input: '??o' 
+	 Sequence size: 1
+Input: 'o' 
+	 Sequence size: 1
+Input: '??g????' 
+	 Sequence size: 1
+Input: 'v?b?vo?' 
+	 Sequence size: 4
+Input: '?' 
+	 Sequence size: 1
+Input: '??b' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '?bb?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '???g??' 
+	 Sequence size: 1
+Input: '?b??' 
+	 Sequence size: 1
+Input: 'o' 
+	 Sequence size: 1
+Input: 'r?y??bb' 
+	 Sequence size: 7
+Input: '??' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?o?o???' 
+	 Sequence size: 1
+Input: '?vg??r' 
+	 Sequence size: 5
+Input: '?b??rv' 
+	 Sequence size: 5
+Input: '?o??' 
+	 Sequence size: 1
+Input: 'g????' 
+	 Sequence size: 1
+Input: '???o' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?o' 
+	 Sequence size: 1
+Input: '??o???' 
+	 Sequence size: 1
+Input: '?bgg??' 
+	 Sequence size: 3
+Input: '??yb?' 
+	 Sequence size: 2
+Input: '?o???' 
+	 Sequence size: 1
+Input: '???r?' 
+	 Sequence size: 1
+Input: '?g' 
+	 Sequence size: 1
+Input: 'r??r???' 
+	 Sequence size: 1
+Input: '??o' 
+	 Sequence size: 1
+Input: 'y?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?ovg?g' 
+	 Sequence size: 5
+Input: 'o' 
+	 Sequence size: 1
+Input: 'r' 
+	 Sequence size: 1
+Input: '?r' 
+	 Sequence size: 1
+Input: '?y?ro?r' 
+	 Sequence size: 4
+Input: '??' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: '??gg??' 
+	 Sequence size: 1
+Input: '???rr' 
+	 Sequence size: 1
+Input: '?b' 
+	 Sequence size: 1
+Input: 'y?r??vv' 
+	 Sequence size: 7
+Input: '?' 
+	 Sequence size: 1
+Input: 'gry??r?' 
+	 Sequence size: 4
+Input: 'b?????' 
+	 Sequence size: 1
+Input: 'b?y????' 
+	 Sequence size: 3
+Input: 'y??gyg?' 
+	 Sequence size: 2
+Input: '?v?b??' 
+	 Sequence size: 3
+Input: '?' 
+	 Sequence size: 1
+Input: '??g?g?' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: 'b' 
+	 Sequence size: 1
+Input: '?vb' 
+	 Sequence size: 2
+Input: 'g' 
+	 Sequence size: 1
+Input: 'g??b' 
+	 Sequence size: 2
+Input: '???' 
+	 Sequence size: 1
+Input: '????ygr' 
+	 Sequence size: 3
+Input: '????' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?g?' 
+	 Sequence size: 1
+Input: '????o?' 
+	 Sequence size: 1
+Input: '?g?' 
+	 Sequence size: 1
+Input: 'b' 
+	 Sequence size: 1
+Input: 'r?' 
+	 Sequence size: 1
+Input: 'rog??' 
+	 Sequence size: 3
+Input: '??o????' 
+	 Sequence size: 1
+Input: 'b?b?r' 
+	 Sequence size: 3
+Input: 'o' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?????g' 
+	 Sequence size: 1
+Input: '?????' 
+	 Sequence size: 1
+Input: 'g??o?o' 
+	 Sequence size: 2
+Input: 'o??' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?b??o??' 
+	 Sequence size: 2
+Input: '???v' 
+	 Sequence size: 1
+Input: 'b????' 
+	 Sequence size: 1
+Input: 'br???' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '??' 
+	 Sequence size: 1
+Input: '?br?g' 
+	 Sequence size: 4
+Input: 'y??' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: 'r???' 
+	 Sequence size: 1
+Input: 'g??g' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'v?y??' 
+	 Sequence size: 3
+Input: 'v??' 
+	 Sequence size: 1
+Input: '???' 
+	 Sequence size: 1
+Input: 'o?o?' 
+	 Sequence size: 1
+Input: 'r' 
+	 Sequence size: 1
+Input: 'vv??' 
+	 Sequence size: 1
+Input: 'y???' 
+	 Sequence size: 1
+Input: '????' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: '?' 
+	 Sequence size: 1
+Input: 'y???' 
+	 Sequence size: 1
+Input: '?y?vv?' 
+	 Sequence size: 4
+Input: 'y?g?g?y' 
+	 Sequence size: 3
+Input: '????' 
+	 Sequence size: 1
+Input: '??r?r' 
+	 Sequence size: 1
+Input: '???yb' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: 'or' 
+	 Sequence size: 2
+Input: '?' 
+	 Sequence size: 1
+Input: 'rv?' 
+	 Sequence size: 2
+Input: '??b??y' 
+	 Sequence size: 2
+Input: 'ry???' 
+	 Sequence size: 2
+Input: '?g' 
+	 Sequence size: 1
+Input: 'v??' 
+	 Sequence size: 1
+Input: 'o?gv?r?' 
+	 Sequence size: 4
+Input: '??' 
+	 Sequence size: 1
+Input: '?y??o' 
+	 Sequence size: 2
+Input: 'r?y???' 
+	 Sequence size: 3
+Input: '?y?????' 
+	 Sequence size: 1
+Input: 'v' 
+	 Sequence size: 1
+Input: 'b' 
+	 Sequence size: 1
+Part1: 6782
